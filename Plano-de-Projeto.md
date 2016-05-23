@@ -87,9 +87,9 @@ O cronograma do projeto é definido levando em consideração a disponibilidade 
 | Etapa | Tempo Estimado |
 |--------|--------|
 | Análise | 1 semana |
-| Projeto | 3 semana |
+| Projeto | 3 semanas |
 | Construção | 4 semanas |
-| Testes | 1 semanas |
+| Testes | 1 semana |
 
 O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da disciplina de Gerência de Projeto.
 
@@ -155,17 +155,17 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 
 |Identificador|Risco| Classificação de prioridade |
 |-------|-----|---------------|
-|RI01|Saída de um membro da equipe| Alto - **6**|
-|RI02|Não conhecimento de um tecnologia| Baixo - **2**|
-|RI03|Doença| Baixo - **2**|
-|RI04|Desistência da disciplina | Médio - **4**|
+|R01|Saída de um membro da equipe| Alto - **6**|
+|R02|Não conhecimento de um tecnologia| Baixo - **2**|
+|R03|Doença| Baixo - **2**|
+|R04|Desistência da disciplina | Médio - **4**|
 
 * Riscos técnicos
 
 |Identificador|Risco | Classificação de Prioridade|
 |------|------|--------------------------|
-|RI05|Defeito no computador| Baixo - **1** |
-|RI06|Indisponibilidade de ferramenta (nuvem)| Alto - **6**|
+|R05|Defeito no computador| Baixo - **1** |
+|R06|Indisponibilidade de ferramenta (nuvem)| Alto - **6**|
 
 
 # Recursos Humanos
@@ -192,9 +192,9 @@ Os riscos de recursos humanos são descritos a seguir, o plano de contingência 
 
 |Identificador| Nome | Classificação |
 |-------------|-------|---------------|
-|R7| Doença|  Baixo - **2**|
-|R8| Saída de um membro | Médio - **3**|
-|R9| Entrada de um membro | Médio - **3**|
+|R07| Doença|  Baixo - **2**|
+|R08| Saída de um membro | Médio - **3**|
+|R09| Entrada de um membro | Médio - **3**|
 |R10| Inexperiência| Médio - **3**|
 
 # Detalhamento de Projeto
