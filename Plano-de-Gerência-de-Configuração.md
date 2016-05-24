@@ -1,6 +1,6 @@
 Plano de Gerência de Configuração
 ------
-versão 1.1
+versão 1.2
 
 # Introdução
 
@@ -24,6 +24,9 @@ Nesta seção está descrito os termos, acrônimos e abreviaturas utilizadas nos
 | PPR | Plano de Projeto|
 | PRI | Plano de Riscos |
 | PFM | Pedido Formal de Mudança |
+| GP | Gerente de Projeto |
+| GC | Gerente de Configuração |
+| ILD | I Love Documentation (nome da aplicação) |
 
 ## Referências bibliográficas
 
@@ -47,10 +50,15 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 
 Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório.
 
+* **Observação:**
+	* Os artefatos produzidos deverão ter um breve comentário, identificando o que foi produzido ou alterado.
+	* Antes de cada "Commit" é obrigatório a comunicação com todo o grupo, via rede social, que será enviada uma alteração ou uma produção de artefato no repositório. Isso serve para que o repositório se mantenha sempre bem organizado.
+	* Todos deverão realizar o "Pull" para atualizar o repositório antes de realizar o "Commit" e "Push".
+
 ## Configuração e Controle de Mudança
 
 O processo para requerimento de mudanças e aprovação é identificado por um documento padrão (PFM), seguindo um conjunto de regras (template). Esse documento deve constar todas as informações referentes a decisão de se realizar uma mudança (identificador do documento de mudança ou problema, informações do interessado, data, título e subtítulo referentes à mudança ou problema, comportamento atual do sistema, motivação, comportamento esperado, entre outras informações não menos importantes). Após todas as informações necessárias forem preenchidas, este documento será vinculado à um outro documento de controle de problemas e mudanças, onde neles estarão contidas o identificador do documento de mudança ou problema, interessado e data, título, caminho em que o documento se encontra, entre outras informações não menos importantes presentes no documento. Assim sendo, possuímos uma forma efetiva e eficiente de rastrear documentos de mudança ou problema e possuir um controle a respeito de tais informações, assim como verificar prioridades presentes no sistema, e assinaturas de aprovação.
-Após tal controle, verificaremos se tal mudança é irrelevante, relevante ou relevante com previsão de impacto. Se for irrelevante, informaremos o Solicitante que tal mudança não irá ser realizada. Caso ela seja relevante e sem previsão de impacto, já passaremos diretamente a efetuar a mudança e logo ela será aprovada pelo Gerente de Configuração do Projeto. E se a mudança tenha relevância, mas haja alguma previsão de impacto nos demais artefatos ou no andamento do processo de desenvolvimento do **ilovedoc**, este possível impacto terá que ser analisado e posteriormente discutido em uma reunião a fim de chegar em uma decisão aprovando tal mudança e prosseguindo com a implementação da mesma ou desaprovando-a e informando ao Solicitante.
+Após tal controle, verificaremos se tal mudança é irrelevante, relevante ou relevante com previsão de impacto. Se for irrelevante, informaremos o Solicitante que tal mudança não irá ser realizada. Caso ela seja relevante e sem previsão de impacto, já passaremos diretamente a efetuar a mudança e logo ela será aprovada pelo Gerente de Configuração do Projeto. E se a mudança tenha relevância, mas haja alguma previsão de impacto nos demais artefatos ou no andamento do processo de desenvolvimento do **ILD**, este possível impacto terá que ser analisado e posteriormente discutido em uma reunião a fim de chegar em uma decisão aprovando tal mudança e prosseguindo com a implementação da mesma ou desaprovando-a e informando ao Solicitante.
 
 
 # Limitações que afetam o PGCS
@@ -69,37 +77,74 @@ As responsabilidades do membros da equipe são descritas na tabela a seguir:
 
 |Nome | Responsabilidade|
 |-----|---------------|
-| Gabriel Barbosa |a|
-| Guilherme Caixeta |b|
-| João Henrique |c|
-| Lucas Vinicios |d|
-| Pedro Victor | Gerente Configuração |
-| Raphael Ferreira |f|
-| Rony Nogueira | Gerente de Projeto |
+| Gabriel Barbosa | Desenvolvedor |
+| Guilherme Caixeta | Gestor da Qualidade|
+| João Henrique | Desenvolvedor |
+| Lucas Vinicios | Desenvolvedor |
+| Pedro Victor | Gerente Configuração e Desenvolvedor |
+| Raphael Ferreira | Desenvolvedor |
+| Rony Nogueira | Gerente de Projeto e Desenvolvedor |
 
-* As responsabilidades podem ser alteradas ao longo do desenvolvimento do projeto.
+* **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
+* **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
+* **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
+* **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
 
 # Treinamentos
 
-A tabela a seguir contém a descrição dos treinamentos efetuados para os integrantes da nossa equipe e os demais usuário do software **ilovedoc**.
+A tabela a seguir contém a descrição dos treinamentos efetuados para os integrantes da nossa equipe e os demais usuário do software **ILD**.
 
 |Treinamento|Objetivo|Público Alvo|
 |---------|------|---------|
 |GitHub| Treinamento para a capacitação da nossa equipe de como acessar o repositório através de uma máquina cliente, como realizar os principais comandos (commit, pull, push, fetch, etc.), como incluir novos itens (Itens de Configuração) dentro do repositório e também como remover do mesmo.|Toda a equipe.|
 |Trello| Capacitação com a finalidade que todos conheçam o sistema de quadro virtual para gerenciamento de tarefas que segue o método "kanban".|Toda a equipe.|
-|Utilização do **ilovedoc**| Capacitação aos usuários, a fim de que possam utilizar todas as funcionalidades desenvolvidas por nossa equipe.| Usuários do Sistema.|
+|Utilização do **ILD**| Capacitação aos usuários, a fim de que possam utilizar todas as funcionalidades desenvolvidas por nossa equipe.| Usuários do Sistema.|
 
 # Políticas
 
 As politicas utilizadas para o desenvolvimento do projeto e que são previstas pelo PGCS são derivadas do modelo MPS.Br Nível G e SCRUM, para o gerenciamento do projeto e aplicação das regras definidas no modelo.
 
-# Atividades Planejadas
+# Planejamento da Equipe
+
+##Horário
+
+As tabelas abaixo identificam a disponibilidade que cada membro da equipe tem ao longo das semanas de trabalho.
+
+**Semana 23/05 - 29/05** (_Horários planejados sábado, dia 21/05_)
+
+| #             | Gabriel Barbosa | Guilheme Caixeta | João Henrique| Lucas Vinicios | Pedro Victor | Raphael Ferreira| Rony Nogueira|
+|---------------|-----------------|------------------|--------------|----------------|--------------|-----------------|--------------|
+|**Segunda**    |-                |-                 |-             | -              | _1h_     | _1h_        |_1h_      |
+|**Terça**      |  _1:30h_     |-                 | _2h_    | _1h_       |_1:30h_             | _1h_        |_1h_      |
+|**Quarta**     |-                |-                 |-             | _1h_       | _1h_     | _1h_        |_1h_      |
+|**Quinta**     | _1:30h_         |-                 | _1h_     |-               | _2h_    | _1h_        |_1h_      |
+|**Sexta**      |-                |-                 |-             |-               | _2h_    | _1h_        |_1 h_      |
+|**Sábado**     | _2h_       |-                 | _1h_     | _1:30h_     |-             |-                |_1h_      |
+|**Domingo**    |-                |-                 |  _1h_    |  _1:30h_    | _0:30h_             |-                |_1h_      |
+|**Total**      | _**5 h/s**_     | _-_              |_**5 h/s**_   |_**5 h/s**_     |_**8 h/s**_   |_**5 h/s**_      |_**7 h/s**_   |
+
+**Semana 30/05 - 03/06** (_Horários a serem planejados domingo, dia 29/05_)
+
+| #             | Gabriel Barbosa | Guilheme Caixeta | João Henrique| Lucas Vinicios | Pedro Victor | Raphael Ferreira| Rony Nogueira|
+|---------------|-----------------|------------------|--------------|----------------|--------------|-----------------|--------------|
+|**Segunda**    |-                |-                 |-             | -              | _-_     | _-_        |_-_      |
+|**Terça**      |  _-_     |-                 | _-_    | _-_       |-             | _-_        |_-_      |
+|**Quarta**     |-                |-                 |-             | _-_       | _-_     | _-_        |_-_      |
+|**Quinta**     | _-_         |-                 | _-_     |-               | _-_    | _-_        |_-_      |
+|**Sexta**      |-                |-                 |-             |-               | _-_    | _-_        |_-_      |
+|**Total**      | _**...**_     | _-_              |_**...**_   |_**...**_     |_**...**_   |_**...**_      |_**...**_   |
+
+* _Sendo que:_
+	* **h -> hora(s)**;
+	* **s -> semana**.
+
+##Atividades
 
 As tabelas abaixo identificam as atividades que cada membro realizará ou realizou ao longo das semanas de trabalho.
 
 **Semana 23/05 - 29/05**
 
-| Responsável |Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação do Gerente de Configuração|
+| Responsável |Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
 |----|-----|----|----|
 |Gabriel|_Link da atividade no Trello_|||
 |Guilherme|_Link da atividade no Trello_|||
@@ -111,7 +156,7 @@ As tabelas abaixo identificam as atividades que cada membro realizará ou realiz
 
 **Semana 30/05 - 03/06**
 
-|Responsável|Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação do Gerente de Configuração|
+|Responsável|Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
 |----|-----|----|----|
 |Gabriel|_Link da atividade no Trello_|||
 |Guilherme|_Link da atividade no Trello_|||
@@ -122,3 +167,11 @@ As tabelas abaixo identificam as atividades que cada membro realizará ou realiz
 |Rony|_Link da atividade no Trello_|||
 
 * **Observação:** A aprovação do **Gerente de Projeto** implica nas observações quanto às atividades realizadas e o prazo de finalização das mesmas, conforme acordado com cada membro, que o tempo de trabalho que seria de no minímo 5 (cinco) horas por semana e com esse tempo seria possível produzir artefatos no Projeto. A aprovação do **Gerente de Configuração** se dá a partir da análise se cada membro seguiu rigorosamente o _Programa de Gerência de Configuração_ e todos os demais tópicos contidos neste _PGCS_.
+* A aprovação é realizada um dia após terminar a semana de trabalho.
+* **Como é feita a aprovação dos Gerentes?**
+	* Cada Gerente irá dar uma aprovação baseada em 5 (cinco) possíveis:
+		* **Péssimo:** O integrante da equipe não realizou nada do que foi planejado, tanto na visão do _GP_, quanto na visão do _GC_;
+		* **Ruim:** Para o _GP_, o integrante produziu artefatos, mas não tudo o que foi planejado e extrapolou o tempo. Para o _GC_, o integrante produziu mas não seguiu em nada o que foi planejado na Gerência de Configuração;
+		* **Regular:** Para o _GP_, o integrante produziu os artefatos solicitados, fora do prazo; Para o _GC_, o integrante produziu, mas trabalhou em dias que não haviam sido planejados para que trabalhasse. Produziu apenas para ficar livre das obrigações;
+		* **Bom:** O cronograma foi seguido. O integrante não procurou os _Gerentes_ para tirar possíveis dúvidas se ele estava no caminho certo e se os artefatos estavam sendo identificados e produzidos corretamente. Mas seguiu os documentos de Planejamento. Não informou quando iria realizar algum "Commit";
+		* **Excelente:** O integrante usou as suas hóras préviamente planejadas sabiamente. Produziu os artefatos que foram solicitados (_GP_), os identificou corretamente, comunicou a equipe antes de fazer algum "Commit" no repositório e trabalhou apenas nas datas planejadas (_GC_). Entrou em contato com cada _Gerente_, tirando possíveis dúvidas, quanto ao projeto e também quanto ao cronograma.
