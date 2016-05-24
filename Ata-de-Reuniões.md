@@ -29,7 +29,7 @@ A seguir é descrito as reuniões Realizadas e Agendadas.
 |---|---|
 |**Identificador**| RE03|
 |**Data** | 23/05/2016|
-|**Horário**| 20:30 as 20:45|
+|**Horário**| 20:30 as 21:00|
 |**Assunto**| Definição das demais responsabilidades no projeto |
-|**Participantes**| _Em Aberto_ |
-|**Conclusão**| _Em Aberto_ |
+|**Participantes**| Todos os integrantes da Equipe |
+|**Conclusão**| Nesta reunião foi definido o Sprint Backlog, as responsabilidades dos membros da equipe e as ferramentas/linguagens de programação que serão utilizadas |
