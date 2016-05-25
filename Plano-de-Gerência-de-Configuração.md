@@ -146,11 +146,11 @@ As tabelas abaixo identificam as atividades que cada membro realizará ou realiz
 
 | Responsável |Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
 |----|-----|----|----|
-|Gabriel|[Atividade 1](https://trello.com/c/WQCF2lyf), [Atividade 2](https://trello.com/c/E1NWPg4Q)|||
+|Gabriel|[Atividade](https://trello.com/c/WQCF2lyf)|||
 |Guilherme|[Atividade 1](https://trello.com/c/ZPf3ngvn), [Atividade 2](https://trello.com/c/990UP66K)|||
 |João|[Atividade](https://trello.com/c/t5vHL76J)|||
 |Lucas|[Atividade](https://trello.com/c/IxitjO78)|||
-|Pedro|[Atividade](https://trello.com/c/mK2LhrnC)|||
+|Pedro|[Atividade 1](https://trello.com/c/E1NWPg4Q), [Atividade 2](https://trello.com/c/mK2LhrnC)|||
 |Raphael|[Atividade](https://trello.com/c/iQks1O16)|||
 |Rony|[Atividade 1](https://trello.com/c/990UP66K), [Atividade 2](https://trello.com/c/EdmiaSVf)|||
 
