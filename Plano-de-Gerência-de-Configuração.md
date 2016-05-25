@@ -146,13 +146,13 @@ As tabelas abaixo identificam as atividades que cada membro realizará ou realiz
 
 | Responsável |Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
 |----|-----|----|----|
-|Gabriel|_Link da atividade no Trello_|||
-|Guilherme|_Link da atividade no Trello_|||
-|João|_Link da atividade no Trello_|||
-|Lucas|_Link da atividade no Trello_|||
-|Pedro|_Link da atividade no Trello_|||
-|Raphael|_Link da atividade no Trello_|||
-|Rony|_Link da atividade no Trello_|||
+|Gabriel|[Atividade 1](https://trello.com/c/WQCF2lyf), [Atividade 2](https://trello.com/c/E1NWPg4Q)|||
+|Guilherme|[Atividade 1](https://trello.com/c/ZPf3ngvn), [Atividade 2](https://trello.com/c/990UP66K)|||
+|João|[Atividade](https://trello.com/c/t5vHL76J)|||
+|Lucas|[Atividade](https://trello.com/c/IxitjO78)|||
+|Pedro|[Atividade](https://trello.com/c/mK2LhrnC)|||
+|Raphael|[Atividade](https://trello.com/c/iQks1O16)|||
+|Rony|[Atividade 1](https://trello.com/c/990UP66K), [Atividade 2](https://trello.com/c/EdmiaSVf)|||
 
 **Semana 30/05 - 03/06**
 
