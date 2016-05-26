@@ -53,6 +53,7 @@ Todos os artefatos referentes a documentação deverão possuir a extensão `.md
 * **Observação:**
 	* Os artefatos produzidos deverão ter um breve comentário, identificando o que foi produzido ou alterado.
 	* Antes de cada "Commit" é obrigatório a comunicação com todo o grupo, via rede social, que será enviada uma alteração ou uma produção de artefato no repositório. Isso serve para que o repositório se mantenha sempre bem organizado.
+	* A revisão dos artefatos produzidos por cada integrante da equipe deverá ser realizada pelo _GP_ ou _GC_ (preferencialmente), **antes** de cada "Commit", verificando se é necessária a inclusão de tal artefato no repositório e se a identificação e descrição do mesmo está em conformidade com o seu conteúdo e com o que é proposto neste PGCS.
 	* Todos deverão realizar o "Pull" para atualizar o repositório antes de realizar o "Commit" e "Push".
 
 ## Configuração e Controle de Mudança
@@ -117,10 +118,10 @@ As tabelas abaixo identificam a disponibilidade que cada membro da equipe tem ao
 |**Segunda**    |-                |-                 |-             | -              | _1h_     | _1h_        |_1h_      |
 |**Terça**      |  _1:30h_     |-                 | _2h_    | _1h_       |_1:30h_             | _1h_        |_1h_      |
 |**Quarta**     |-                |-                 |-             | _1h_       | _1h_     | _1h_        |_1h_      |
-|**Quinta**     | _1:30h_         |-                 | _1h_     |-               | _2h_    | _1h_        |_1h_      |
+|**Quinta**     | _1:30h_         |2h                 | _1h_     |-               | _2h_    | _1h_        |_1h_      |
 |**Sexta**      |-                |-                 |-             |-               | _2h_    | _1h_        |_1 h_      |
-|**Sábado**     | _2h_       |-                 | _1h_     | _1:30h_     |-             |-                |_1h_      |
-|**Domingo**    |-                |-                 |  _1h_    |  _1:30h_    | _0:30h_             |-                |_1h_      |
+|**Sábado**     | _2h_       |2h                 | _1h_     | _1:30h_     |-             |-                |_1h_      |
+|**Domingo**    |-                |1h                 |  _1h_    |  _1:30h_    | _0:30h_             |-                |_1h_      |
 |**Total**      | _**5 h/s**_     | _-_              |_**5 h/s**_   |_**5 h/s**_     |_**8 h/s**_   |_**5 h/s**_      |_**7 h/s**_   |
 
 **Semana 30/05 - 03/06** (_Horários a serem planejados domingo, dia 29/05_)
