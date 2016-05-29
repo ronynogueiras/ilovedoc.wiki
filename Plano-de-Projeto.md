@@ -28,7 +28,7 @@ O ciclo de vida adotado é composto por:
 
 Ao final do ciclo é realizada a **Liberação** de uma versão funcional do produto para o _Product Owner_ realizar o teste de aceitação, após a aceitação, a versão é colocada em produção, caso não haja aceitação pelo _Product Owner_, será avaliada as incosistências e realiazada as correções, e o ciclo de vida retorna ao início.
 
-## Detalhamento dos Artefatos
+## 1.3 Detalhamento dos Artefatos
 
 Os artefatos gerados durante o processo possuem **Grau de Importância**, que varia de 0 a 10 levando em consideração o impacto no projeto, veja a tabela seguinte:
 
@@ -50,7 +50,7 @@ Definição dos artefatos gerados em cada etapa do ciclo de vida são definidos 
 | Código Fonte | Códigos produzidos durante a implementação e manutenção do produto de software ao longo do ciclo de vida| Implementação/Manutenção | 3 |
 * Tabela com o detalhamento dos artefatos gerados no ciclo de vida
 
-## Estimativas de Esforço
+## 1.4 Estimativas de Esforço
 
 Nesta seção é apresentada a estimativa de esforço em recursos humanos, financeiros e físicos do projeto.
 
@@ -74,13 +74,13 @@ Estimativa de esforço com base no custo:
 
 _Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto), os custos financeiros não são aplicáveis a este projeto._
 
-# Custo do Projeto
+#2 Custo do Projeto
 
 Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
 As ferramentas utilizadas serão descritas na seção **Recursos**.
 
 
-## Cronograma
+#3 Cronograma
 
 O cronograma do projeto é definido levando em consideração a disponibilidade da equipe e o ciclo de vida adotado para o desenvolvimento. As estimativas de cronograma são definidas abaixo:
 
@@ -93,7 +93,7 @@ O cronograma do projeto é definido levando em consideração a disponibilidade 
 
 O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da disciplina de Gerência de Projeto.
 
-## Recursos
+#4 Recursos
 
 As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
 Neste projeto são utilizadas as seguintes ferramentas:
@@ -112,15 +112,15 @@ Neste projeto são utilizadas as seguintes ferramentas:
 |GitKraken| Controle de versão desktop|
 |Cloud 9 | Plataforma de desenvolvimento em nuvem|
 
-## Pontos de Controle
+#5 Pontos de Controle 
 
 Os pontos de controle são definidos para que ocorram entre a transição das fases do ciclo de vida do software, que foi descrito na Estratégia Organizacional.
 
-# Gerencia de Riscos
+#6 Gerencia de Riscos
 
 Nesta seção são apresentados métricas e tipos de riscos que podem afetar o desenvolvimento do produto de software.
 
-## Métricas de Risco
+##6.1 Métricas de Risco
 
 As métricas adotadas para o controle e identificação dos riscos são descritas na tabela abaixo:
 
@@ -147,7 +147,7 @@ A classificação de prioridade de um risco pode ser calculado através do **pro
 |Entre 3 e 4 | Médio |
 |Entre 5 e 6 | Alto |
 
-## Tipos de Risco
+#6.2 Tipos de Risco
 
 Os riscos identificados e descritos são relacionados à riscos de equipe e riscos técnicos, riscos referentes a ambiente de desenvolvimento e ferramentas não são considerados nesse plano de projeto, devido o uso de ambiente de desenvolvimento em nuvem.
 
@@ -168,11 +168,11 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 |R06|Indisponibilidade de ferramenta (nuvem)| Alto - **6**|
 
 
-# Recursos Humanos
+#7 Recursos Humanos
 
 Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
 
-## Responsabilidades
+##7.1 Responsabilidades
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
@@ -186,7 +186,7 @@ As responsabilidades foram atribuídas de acordo com a necessidade do projeto. A
 |Raphael Ferreira| _Não definido_|
 |Rony Nogueira | _Não definido_|
 
-## Riscos de Recursos Humanos
+##7.2 Riscos de Recursos Humanos
 
 Os riscos de recursos humanos são descritos a seguir, o plano de contingência utilizado é descrito no documento **Gerência de Riscos**.
 
@@ -197,25 +197,25 @@ Os riscos de recursos humanos são descritos a seguir, o plano de contingência 
 |R09| Entrada de um membro | Médio - **3**|
 |R10| Inexperiência| Médio - **3**|
 
-# Detalhamento de Projeto
+#8 Detalhamento de Projeto
 
 O projeto será desenvolvido utilizando linguagens de programação e ferramentas _Open Source_ (Código Aberto).
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
 
 
-## Armazenamento dos artefatos
+##8.1 Armazenamento dos artefatos
 
 Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**.
 
-# Monitoramento
+#9 Monitoramento
 
 Os artefatos gerados e modificados no projeto deverão ser monitorados ao longo do desenvolvimento, a fim de estabelecer se o plano de projeto está sendo seguido ou não.
 O monitoramento deve ser realizado pelo responsável indicado no item **Responsabilidades**, utilizando as ferramentas descritas na seção de recursos.
 
-# Manutenção
+#10 Manutenção
 
 Os pedidos de mudança deverão ser realizados utilizando o _Issues_ do repositório. As mudanças realizadas deverão ser documentadas no **Relatório de Mudanças** pelo responsável indicado na seção de **Responsabilidades**.
 
-# Aprovação Formal
+#11 Aprovação Formal
 
 A aprovação deverá ser realizada por todos os envolvidos no projeto.
