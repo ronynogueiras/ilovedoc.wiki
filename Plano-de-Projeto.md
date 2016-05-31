@@ -178,15 +178,20 @@ Este projeto possui como recursos humanos o grupo formado pelos alunos na discip
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
-|Nome | Responsabilidade |
-|-----|------------------|
-|Gabriel Barbosa | _Não definido_|
-|Guilherme Caixeta| _Não definido_|
-|João Henrique | _Não definido_|
-|Lucas Vinicios| _Não definido_|
-|Pedro Victor| _Não definido_|
-|Raphael Ferreira| _Não definido_|
-|Rony Nogueira | _Não definido_|
+|Nome | Responsabilidade|
+|-----|---------------|
+| Gabriel Barbosa | Desenvolvedor |
+| Guilherme Caixeta | Gestor da Qualidade|
+| João Henrique | Desenvolvedor |
+| Lucas Vinicios | Desenvolvedor |
+| Pedro Victor | Gerente Configuração e Desenvolvedor |
+| Raphael Ferreira | Desenvolvedor |
+| Rony Nogueira | Gerente de Projeto e Desenvolvedor |
+
+* **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
+* **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
+* **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
+* **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
 
 ##7.2 Riscos de Recursos Humanos
 
