@@ -93,6 +93,8 @@ O cronograma do projeto é definido levando em consideração a disponibilidade 
 
 O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da disciplina de Gerência de Projeto.
 
+* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Atividades)  para conferir o cronograma em detalhes.**
+
 #4 Recursos
 
 As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
@@ -205,7 +207,7 @@ O software será desenvolvido para ser utilizado na plataforma **Web**, utilizan
 
 ##8.1 Armazenamento dos artefatos
 
-Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**.
+Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**. A partir do nível F do MPS.BR.
 
 #9 Monitoramento
 
