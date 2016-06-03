@@ -2,19 +2,17 @@
 
 A criação deste projeto tem o objetivo de auxiliar empresas e alunos na criação da documentação, controle, comunicação e execução de projetos de software em diferentes modelos/guias de implementação. Inicialmente a ferramenta disponiblizará os recursos de identificação do processo mais adequado para a empresa seguindo uma série de diretrizes pré-estabelecidas, modelos de implementação como MPS.Br Nível G e o desenvolvimento de um projeto utilizando a metodologia SCRUM.
 
-## 1.1. Objetivos
+O `I LOVE DOC`, tem o objetivo de facilitar a documentação, controle e organização de um projeto em desenvolvimento, oferecendo suporte à modelos e metodologias de desenvolvimento, inicialmente, será oferecido suporte a metodologia SCRUM e o modelo MPS.Br nível G.
+O `I LOVE DOC` oferecerá templates de documentos referentes ao modelo/metodologia escolhido, o controle dos papéis dos integrantes da equipe, a comunicação entre os envolvidos no projeto e demais funcionalidades de apoio.
 
-O `NOME_DO_PROJETO`, tem o objetivo de facilitar a documentação, controle e organização de um projeto em desenvolvimento, oferecendo suporte à modelos e metodologias de desenvolvimento, inicialmente, será oferecido suporte a metodologia SCRUM e o modelo MPS.Br nível G.
-O `NOME_DO_PROJETO` oferecerá templates de documentos referentes ao modelo/metodologia escolhido, o controle dos papéis dos integrantes da equipe, a comunicação entre os envolvidos no projeto e demais funcionalidades de apoio.
-
-## 1.2. Estratégia Organizacional
+#2. Estratégia Organizacional
 
 Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo incremental em conjunto com a metodologia SCRUM. As modelagens, processos e detalhes da estrategia organizacional esta disponível no Processo de Gerencia de Projetos
 
 * **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/blob/master/docs/Processo%20de%20Gerencia%20de%20Projetos.pdf)  para conferir o Processo e Estrategias em detalhes.**
 
 
-## 1.3 Detalhamento dos Artefatos
+#3 Detalhamento dos Artefatos
 
 Os artefatos gerados durante o processo possuem **Grau de Importância**, que varia de 0 a 10 levando em consideração o impacto no projeto, veja a tabela seguinte:
 
@@ -35,31 +33,7 @@ Definição dos artefatos gerados em cada etapa do ciclo de vida são definidos 
 | Código Fonte | Códigos produzidos durante a implementação e manutenção do produto de software ao longo do ciclo de vida| Implementação/Manutenção | 3 |
 * Tabela com o detalhamento dos artefatos gerados no ciclo de vida
 
-## 1.4 Estimativas de Esforço
-
-Nesta seção é apresentada a estimativa de esforço em recursos humanos, financeiros e físicos do projeto.
-
-Estimativa de esforço para realização de uma funcionalidade com base no tempo:
-
-|Métrica | Classificação | Valor |
-|--------|---------------|-------|
-|Menor ou igual a **1 dia** | Baixo | 1 |
-|Entre **2 e 4 dias** | Médio | 2 |
-|Maior que **4 dias** | Alto | 3|
-
-Estimativa de esforço com base no escopo:
-
-|Métrica | Classificação | Valor |
-|--------|---------------|-------|
-|Manutenção de Artefato | Alto | 3 |
-|Revisão de Artefato | Médio | 2|
-|Novo Artefato | Baixo | 1 |
-
-Estimativa de esforço com base no custo:
-
-_Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto), os custos financeiros não são aplicáveis a este projeto._
-
-#2 Cronograma
+#4 Cronograma
 
 O cronograma do projeto é definido levando em consideração a disponibilidade da equipe e o ciclo de vida adotado para o desenvolvimento. As estimativas de cronograma são definidas abaixo:
 
@@ -74,16 +48,15 @@ O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da discip
 
 * **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Atividades)  para conferir o cronograma em detalhes.**
 
-
-#3 Pontos de Controle e Marcos 
+#5 Pontos de Controle e Marcos 
 
 Os pontos de controle são definidos para que ocorram entre a transição das fases do ciclo de vida do software, que foi descrito na Estratégia Organizacional.
 
-#4 Riscos
+#6 Riscos
 
 Nesta seção são apresentados métricas e tipos de riscos que podem afetar o desenvolvimento do produto de software.
 
-##4.1 Métricas de Risco
+##6.1 Métricas de Risco
 
 As métricas adotadas para o controle e identificação dos riscos são descritas na tabela abaixo:
 
@@ -110,7 +83,7 @@ A classificação de prioridade de um risco pode ser calculado através do **pro
 |Entre 3 e 4 | Médio |
 |Entre 5 e 6 | Alto |
 
-##4.2 Tipos de Risco
+##6.2 Tipos de Risco
 
 Os riscos identificados e descritos são relacionados à riscos de equipe e riscos técnicos, riscos referentes a ambiente de desenvolvimento e ferramentas não são considerados nesse plano de projeto, devido o uso de ambiente de desenvolvimento em nuvem.
 
@@ -139,13 +112,13 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 |R09| Entrada de um membro | Médio - **3**|
 |R10| Inexperiência| Médio - **3**|
 
-#5 Recursos 
+#7 Recursos 
 
-##5.1 Recursos Humanos
+##7.1 Recursos Humanos
 
 Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
 
-##5.1.1 Responsabilidades e Papeis
+##7.1.1 Responsabilidades e Papeis
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
@@ -167,7 +140,7 @@ As responsabilidades foram atribuídas de acordo com a necessidade do projeto. A
 * **Product Owner - Gerente do Produto Scrum
 * **Scrum Master - Lider do projeto Scrum
 
-##5.2 Recursos de desenvolvimento
+##7.2 Recursos de desenvolvimento
 
 As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
 Neste projeto são utilizadas as seguintes ferramentas:
@@ -190,32 +163,67 @@ Neste projeto são utilizadas as seguintes ferramentas:
 Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
 As ferramentas utilizadas serão descritas na seção **Recursos**.
 
-## Recursos Fisicos
+##7.3 Recursos Físicos
 
-|Tipo | Especificacao | Custo |
+|Tipo | Especificação | Custo |
+|--------|--------|--------|
 |Ambiente de trabalho| Utilizado ambiente home-station e laboratórios da UFG| Sem custo
 |Equipamentos| Utilizados computadores dos laboratórios da UFG e pessoais | Sem custo
 
+#8 Estimativas de Esforço e Custos
 
-#6 Detalhamento de Projeto
+Nesta seção é apresentada a estimativa de esforço em recursos humanos, financeiros e físicos do projeto.
+
+Estimativa de esforço para realização de uma funcionalidade com base no tempo:
+
+|Métrica | Classificação | Valor |
+|--------|---------------|-------|
+|Menor ou igual a **1 dia** | Baixo | 1 |
+|Entre **2 e 4 dias** | Médio | 2 |
+|Maior que **4 dias** | Alto | 3|
+
+Estimativa de esforço com base no escopo:
+
+|Métrica | Classificação | Valor |
+|--------|---------------|-------|
+|Manutenção de Artefato | Alto | 3 |
+|Revisão de Artefato | Médio | 2|
+|Novo Artefato | Baixo | 1 |
+
+Estimativa de esforço com base no custo:
+
+_Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto), os custos financeiros não são aplicáveis a este projeto._
+
+#9 Dados relevantes do Projeto
 
 O projeto será desenvolvido utilizando linguagens de programação e ferramentas _Open Source_ (Código Aberto).
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
 
 
-##6.1 Armazenamento dos artefatos
+##9.1 Armazenamento dos artefatos
 
-Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**. A partir do nível F do MPS.BR.
+Os artefatos referentes a este projeto estão armazenados na Wiki e no GitHub, segue em anexo o link dos repositórios:
+* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc)  para conferir o diretório no GitHub.**
+* **[Clique aqui](https://https://github.com/ronynogueiras/ilovedoc/wiki)  para conferir o diretório no Wiki.**
 
-#7 Monitoramento
+##9.2 Controle de acesso
+
+Abaixo estão especificados as permissões de acesso para o dado conforme o integrante ou o perfil do integrante do projeto:
+
+| Integrante ou Perfil | Leitura | Edição | Execução |
+|--------|--------|--------|--------|
+| Todos colaboradores (todos possuem o mesmo perfil) | Sim | Sim | Sim |
+
+
+#10 Monitoramento
 
 Os artefatos gerados e modificados no projeto deverão ser monitorados ao longo do desenvolvimento, a fim de estabelecer se o plano de projeto está sendo seguido ou não.
 O monitoramento deve ser realizado pelo responsável indicado no item **Responsabilidades**, utilizando as ferramentas descritas na seção de recursos.
 
-#8 Manutenção
+#11 Manutenção
 
 Os pedidos de mudança deverão ser realizados utilizando o _Issues_ do repositório. As mudanças realizadas deverão ser documentadas no **Relatório de Mudanças** pelo responsável indicado na seção de **Responsabilidades**.
 
-#9 Aprovação Formal
+#12 Aprovação Formal
 
 A aprovação deverá ser realizada por todos os envolvidos no projeto.
