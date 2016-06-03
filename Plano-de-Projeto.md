@@ -5,20 +5,6 @@ A criação deste projeto tem o objetivo de auxiliar empresas e alunos na criaç
 O `I LOVE DOC`, tem o objetivo de facilitar a documentação, controle e organização de um projeto em desenvolvimento, oferecendo suporte à modelos e metodologias de desenvolvimento, inicialmente, será oferecido suporte a metodologia SCRUM e o modelo MPS.Br nível G.
 O `I LOVE DOC` oferecerá templates de documentos referentes ao modelo/metodologia escolhido, o controle dos papéis dos integrantes da equipe, a comunicação entre os envolvidos no projeto e demais funcionalidades de apoio.
 
-## Termos chave, acrônimos, abreviaturas
-
-Nesta seção está descrito os termos, acrônimos e abreviaturas utilizadas nos artefatos do projeto. As definições estão na tabela a seguir:
-
-|Termo/Acrônimo/Abreviação | Significado|
-|--------------------------|------------|
-| PGCS| Plano de Gerência de Configuração de Software|
-| PPR | Plano de Projeto|
-| PRI | Plano de Riscos |
-| PFM | Pedido Formal de Mudança |
-| GP | Gerente de Projeto |
-| GC | Gerente de Configuração |
-| ILD | I Love Documentation (nome da aplicação) |
-
 #2. Estratégia Organizacional
 
 Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo incremental em conjunto com a metodologia SCRUM. As modelagens, processos e detalhes da estrategia organizacional esta disponível no Processo de Gerencia de Projetos
@@ -208,7 +194,22 @@ Abaixo estão especificados as permissões de acesso para o dado conforme o inte
 |--------|--------|--------|--------|
 | Todos colaboradores (todos possuem o mesmo perfil) | Sim | Sim | Sim |
 
-##8.3 Detalhamento dos Artefatos
+##8.3 Termos chave, acrônimos, abreviaturas
+
+Nesta seção está descrito os termos, acrônimos e abreviaturas utilizadas nos artefatos do projeto. As definições estão na tabela a seguir:
+
+|Termo/Acrônimo/Abreviação | Significado|
+|--------------------------|------------|
+| PGCS| Plano de Gerência de Configuração de Software|
+| PPR | Plano de Projeto|
+| PRI | Plano de Riscos |
+| PFM | Pedido Formal de Mudança |
+| GP | Gerente de Projeto |
+| GC | Gerente de Configuração |
+| ILD | I Love Documentation (nome da aplicação) |
+
+
+##8.4 Detalhamento dos Artefatos
 
 Os artefatos gerados durante o processo possuem **Grau de Importância**, que varia de 0 a 10 levando em consideração o impacto no projeto, veja a tabela seguinte:
 
