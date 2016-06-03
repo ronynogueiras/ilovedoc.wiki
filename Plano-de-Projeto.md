@@ -172,7 +172,7 @@ Estimativa de esforço com base no escopo:
 
 _Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto) e ambiente físico acadêmico, os custos financeiros não são aplicáveis a este projeto._
 
-#8 Dados relevantes do Projeto
+#8 Dados Relevantes do Projeto
 
 O projeto será desenvolvido utilizando linguagens de programação e ferramentas _Open Source_ (Código Aberto).
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
