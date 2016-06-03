@@ -178,11 +178,13 @@ O projeto será desenvolvido utilizando linguagens de programação e ferramenta
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
 
 
-##8.1 Armazenamento dos artefatos
+##8.1 Armazenamento dos artefatos e códigos
 
-Os artefatos referentes a este projeto estão armazenados na Wiki e no GitHub, segue em anexo o link dos repositórios:
+Os artefatos referentes a este projeto estão armazenados na Wiki e no GitHub, e para os codigos foi utilizado o Cloud9, segue em anexo o link dos repositórios:
+
 * **[Clique aqui](https://github.com/ronynogueiras/ilovedoc)  para conferir o diretório no GitHub.**
 * **[Clique aqui](https://https://github.com/ronynogueiras/ilovedoc/wiki)  para conferir o diretório no Wiki.**
+* **[Clique aqui](https://https://https://c9.io/)  para conferir o diretório no Cloud9**
 
 ##8.2 Controle de acesso
 
