@@ -100,15 +100,15 @@ Este projeto possui como recursos humanos o grupo formado pelos alunos na discip
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
-|Nome | Responsabilidade - Papel|
-|-----|---------------|
-| Gabriel Barbosa | Desenvolvedor - Dev.Team|
-| Guilherme Caixeta | Gestor da Qualidade - Dev.Team|
-| João Henrique | Desenvolvedor - Dev.Team |
-| Lucas Vinicios | Desenvolvedor - Dev.Team |
-| Pedro Victor | Gerente Configuração e Desenvolvedor - Dev.Team |
-| Raphael Ferreira | Desenvolvedor - Dev.Team |
-| Rony Nogueira | Gerente de Projeto e Desenvolvedor - Product Owner - Scrum Master |
+|Nome | Responsabilidade - Papel| Capacidade - Competencia|
+|-----|---------------|----------|
+| Gabriel Barbosa | Desenvolvedor - Dev.Team| Cap. referente ao 5º período de ES da UFG|
+| Guilherme Caixeta | Gestor da Qualidade - Dev.Team| Cap. referente ao 5º período de ES da UFG|
+| João Henrique | Desenvolvedor - Dev.Team | Cap. referente ao 5º período de ES da UFG|
+| Lucas Vinicios | Desenvolvedor - Dev.Team | Cap. referente ao 5º período de ES da UFG|
+| Pedro Victor | Gerente Configuração e Desenvolvedor - Dev.Team | Cap. referente ao 5º período de ES da UFG|
+| Raphael Ferreira | Desenvolvedor - Dev.Team | Cap. referente ao 5º período de ES da UFG|
+| Rony Nogueira | Gerente de Projeto e Desenvolvedor - Product Owner - Scrum Master | Cap. referente ao 5º período de ES da UFG|
 
 * **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
 * **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
