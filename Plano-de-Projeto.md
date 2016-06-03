@@ -30,7 +30,6 @@ Definição dos artefatos gerados em cada etapa do ciclo de vida são definidos 
 | Artefato | Funcionalidade | Fase |Importância|
 |----------|----------------|-----|-----------|
 |Plano de Projeto| Definições gerais do projeto, como: custo, cronogramas, artefatos esperados, ciclo de vida e outros itens esperados nas etapas do ciclo de vida| Projeto | 10 |
-|Plano de Gerência de Configuração| Definição do controle de configuração do projeto, como nomenclatura, acessibilidade, armazenamento e controle de versão do projeto.| Análise | 8 |
 |Relatório de Riscos | Definição dos possíveis riscos que poderão ocorrer durante o ciclo de vida do projeto| Análise | 5 |
 | Relatório de Mudança | Responsável por armazenar informações relativas a mudanças de artefatos do projeto. | Todo o ciclo de vida | 7 |
 | Código Fonte | Códigos produzidos durante a implementação e manutenção do produto de software ao longo do ciclo de vida| Implementação/Manutenção | 3 |
@@ -60,13 +59,7 @@ Estimativa de esforço com base no custo:
 
 _Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto), os custos financeiros não são aplicáveis a este projeto._
 
-#2 Custo do Projeto
-
-Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
-As ferramentas utilizadas serão descritas na seção **Recursos**.
-
-
-#3 Cronograma
+#2 Cronograma
 
 O cronograma do projeto é definido levando em consideração a disponibilidade da equipe e o ciclo de vida adotado para o desenvolvimento. As estimativas de cronograma são definidas abaixo:
 
@@ -81,34 +74,16 @@ O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da discip
 
 * **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Atividades)  para conferir o cronograma em detalhes.**
 
-#4 Recursos
 
-As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
-Neste projeto são utilizadas as seguintes ferramentas:
-
-| Ferramenta | Finalidade |
-|--------|--------|
-|Git| Controle de Versão |
-|GitHub | Servidor de Controle de Versão|
-|Hangouts| Comunicação e reuniões online |
-|WhatsApp | Comunicação diária da equipe|
-|Trello| Controle de Tarefas|
-|Visual Studio| Editor de código |
-|Sublime Text | Editor de código |
-|Draw.io | Desenhos de diagramas e fluxos |
-|Astah Community | Desenhos de diagramas |
-|GitKraken| Controle de versão desktop|
-|Cloud 9 | Plataforma de desenvolvimento em nuvem|
-
-#5 Pontos de Controle 
+#3 Pontos de Controle e Marcos 
 
 Os pontos de controle são definidos para que ocorram entre a transição das fases do ciclo de vida do software, que foi descrito na Estratégia Organizacional.
 
-#6 Gerencia de Riscos
+#4 Riscos
 
 Nesta seção são apresentados métricas e tipos de riscos que podem afetar o desenvolvimento do produto de software.
 
-##6.1 Métricas de Risco
+##4.1 Métricas de Risco
 
 As métricas adotadas para o controle e identificação dos riscos são descritas na tabela abaixo:
 
@@ -135,7 +110,7 @@ A classificação de prioridade de um risco pode ser calculado através do **pro
 |Entre 3 e 4 | Médio |
 |Entre 5 e 6 | Alto |
 
-#6.2 Tipos de Risco
+##4.2 Tipos de Risco
 
 Os riscos identificados e descritos são relacionados à riscos de equipe e riscos técnicos, riscos referentes a ambiente de desenvolvimento e ferramentas não são considerados nesse plano de projeto, devido o uso de ambiente de desenvolvimento em nuvem.
 
@@ -155,12 +130,34 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 |R05|Defeito no computador| Baixo - **1** |
 |R06|Indisponibilidade de ferramenta (nuvem)| Alto - **6**|
 
+#5 Recursos Fisicos
 
-#7 Recursos Humanos
+As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
+Neste projeto são utilizadas as seguintes ferramentas:
+
+| Ferramenta | Finalidade |
+|--------|--------|
+|Git| Controle de Versão |
+|GitHub | Servidor de Controle de Versão|
+|Hangouts| Comunicação e reuniões online |
+|WhatsApp | Comunicação diária da equipe|
+|Trello| Controle de Tarefas|
+|Visual Studio| Editor de código |
+|Sublime Text | Editor de código |
+|Draw.io | Desenhos de diagramas e fluxos |
+|Astah Community | Desenhos de diagramas |
+|GitKraken| Controle de versão desktop|
+|Cloud 9 | Plataforma de desenvolvimento em nuvem|
+
+
+Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
+As ferramentas utilizadas serão descritas na seção **Recursos**.
+
+#6 Recursos Humanos
 
 Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
 
-##7.1 Responsabilidades e Papeis
+##6.1 Responsabilidades e Papeis
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
@@ -182,7 +179,7 @@ As responsabilidades foram atribuídas de acordo com a necessidade do projeto. A
 * **Product Owner - Gerente do Produto Scrum
 * **Scrum Master - Lider do projeto Scrum
 
-##7.2 Riscos de Recursos Humanos
+##6.2 Riscos de Recursos Humanos
 
 Os riscos de recursos humanos são descritos a seguir, o plano de contingência utilizado é descrito no documento **Gerência de Riscos**.
 
@@ -193,25 +190,25 @@ Os riscos de recursos humanos são descritos a seguir, o plano de contingência 
 |R09| Entrada de um membro | Médio - **3**|
 |R10| Inexperiência| Médio - **3**|
 
-#8 Detalhamento de Projeto
+#7 Detalhamento de Projeto
 
 O projeto será desenvolvido utilizando linguagens de programação e ferramentas _Open Source_ (Código Aberto).
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
 
 
-##8.1 Armazenamento dos artefatos
+##7.1 Armazenamento dos artefatos
 
 Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**. A partir do nível F do MPS.BR.
 
-#9 Monitoramento
+#8 Monitoramento
 
 Os artefatos gerados e modificados no projeto deverão ser monitorados ao longo do desenvolvimento, a fim de estabelecer se o plano de projeto está sendo seguido ou não.
 O monitoramento deve ser realizado pelo responsável indicado no item **Responsabilidades**, utilizando as ferramentas descritas na seção de recursos.
 
-#10 Manutenção
+#9 Manutenção
 
 Os pedidos de mudança deverão ser realizados utilizando o _Issues_ do repositório. As mudanças realizadas deverão ser documentadas no **Relatório de Mudanças** pelo responsável indicado na seção de **Responsabilidades**.
 
-#11 Aprovação Formal
+#10 Aprovação Formal
 
 A aprovação deverá ser realizada por todos os envolvidos no projeto.
