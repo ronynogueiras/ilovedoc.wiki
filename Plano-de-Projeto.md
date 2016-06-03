@@ -136,13 +136,12 @@ As responsabilidades foram atribuídas de acordo com a necessidade do projeto. A
 * **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
 * **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
 * **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
-* **Dev. Team - Equipe de desenvolvimento Scrum
-* **Product Owner - Gerente do Produto Scrum
-* **Scrum Master - Lider do projeto Scrum
+* **Dev. Team:** Equipe de desenvolvimento Scrum
+* **Product Owner:** Gerente do Produto Scrum
+* **Scrum Master:** Lider do projeto Scrum
 
 ##7.2 Recursos de desenvolvimento
 
-As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
 Neste projeto são utilizadas as seguintes ferramentas:
 
 | Ferramenta | Finalidade |
@@ -159,7 +158,6 @@ Neste projeto são utilizadas as seguintes ferramentas:
 |GitKraken| Controle de versão desktop|
 |Cloud 9 | Plataforma de desenvolvimento em nuvem|
 
-
 Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
 As ferramentas utilizadas serão descritas na seção **Recursos**.
 
@@ -170,9 +168,11 @@ As ferramentas utilizadas serão descritas na seção **Recursos**.
 |Ambiente de trabalho| Utilizado ambiente home-station e laboratórios da UFG| Sem custo
 |Equipamentos| Utilizados computadores dos laboratórios da UFG e pessoais | Sem custo
 
+Devido a utilização de ambiente de trabalho acadêmico ou particular, os custos referentes com recursos físicos no projeto não foram aplicados
+
 #8 Estimativas de Esforço e Custos
 
-Nesta seção é apresentada a estimativa de esforço em recursos humanos, financeiros e físicos do projeto.
+##8.1 Estimativas de Esforço
 
 Estimativa de esforço para realização de uma funcionalidade com base no tempo:
 
@@ -190,9 +190,9 @@ Estimativa de esforço com base no escopo:
 |Revisão de Artefato | Médio | 2|
 |Novo Artefato | Baixo | 1 |
 
-Estimativa de esforço com base no custo:
+##8.2 Custos
 
-_Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto), os custos financeiros não são aplicáveis a este projeto._
+_Por ser um projeto acadêmico e por utilizar tecnologias Open Source (Código Aberto) e ambiente físico acadêmico, os custos financeiros não são aplicáveis a este projeto._
 
 #9 Dados relevantes do Projeto
 
