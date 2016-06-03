@@ -130,7 +130,44 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 |R05|Defeito no computador| Baixo - **1** |
 |R06|Indisponibilidade de ferramenta (nuvem)| Alto - **6**|
 
-#5 Recursos Fisicos
+* Riscos de Recursos Humanos
+
+|Identificador| Nome | Classificação |
+|-------------|-------|---------------|
+|R07| Doença|  Baixo - **2**|
+|R08| Saída de um membro | Médio - **3**|
+|R09| Entrada de um membro | Médio - **3**|
+|R10| Inexperiência| Médio - **3**|
+
+#5 Recursos 
+
+##5.1 Recursos Humanos
+
+Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
+
+##5.1.1 Responsabilidades e Papeis
+
+As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
+
+|Nome | Responsabilidade - Papel|
+|-----|---------------|
+| Gabriel Barbosa | Desenvolvedor - Dev.Team|
+| Guilherme Caixeta | Gestor da Qualidade - Dev.Team|
+| João Henrique | Desenvolvedor - Dev.Team |
+| Lucas Vinicios | Desenvolvedor - Dev.Team |
+| Pedro Victor | Gerente Configuração e Desenvolvedor - Dev.Team |
+| Raphael Ferreira | Desenvolvedor - Dev.Team |
+| Rony Nogueira | Gerente de Projeto e Desenvolvedor - Product Owner - Scrum Master |
+
+* **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
+* **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
+* **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
+* **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
+* **Dev. Team - Equipe de desenvolvimento Scrum
+* **Product Owner - Gerente do Produto Scrum
+* **Scrum Master - Lider do projeto Scrum
+
+##5.2 Recursos de desenvolvimento
 
 As ferramentas utilizadas para auxílio do desenvolvimento do produto de software são _Open Source_ (Código Aberto), e não possuem custo de utilização.
 Neste projeto são utilizadas as seguintes ferramentas:
@@ -153,62 +190,32 @@ Neste projeto são utilizadas as seguintes ferramentas:
 Devido a utilização de ferramentas e serviços _Open Source_ (Código aberto), os custos financeiros com ferramentas utilizadas nas fases de **Análise, Projeto, Implementação, Verificação** não são aplicados neste projeto.
 As ferramentas utilizadas serão descritas na seção **Recursos**.
 
-#6 Recursos Humanos
+## Recursos Fisicos
 
-Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
+|Tipo | Especificacao | Custo |
+|Ambiente de trabalho| Utilizado ambiente home-station e laboratórios da UFG| Sem custo
+|Equipamentos| Utilizados computadores dos laboratórios da UFG e pessoais | Sem custo
 
-##6.1 Responsabilidades e Papeis
 
-As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
-
-|Nome | Responsabilidade - Papel|
-|-----|---------------|
-| Gabriel Barbosa | Desenvolvedor - Dev.Team|
-| Guilherme Caixeta | Gestor da Qualidade - Dev.Team|
-| João Henrique | Desenvolvedor - Dev.Team |
-| Lucas Vinicios | Desenvolvedor - Dev.Team |
-| Pedro Victor | Gerente Configuração e Desenvolvedor - Dev.Team |
-| Raphael Ferreira | Desenvolvedor - Dev.Team |
-| Rony Nogueira | Gerente de Projeto e Desenvolvedor - Product Owner - Scrum Master |
-
-* **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
-* **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
-* **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
-* **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
-* **Dev. Team - Equipe de desenvolvimento Scrum
-* **Product Owner - Gerente do Produto Scrum
-* **Scrum Master - Lider do projeto Scrum
-
-##6.2 Riscos de Recursos Humanos
-
-Os riscos de recursos humanos são descritos a seguir, o plano de contingência utilizado é descrito no documento **Gerência de Riscos**.
-
-|Identificador| Nome | Classificação |
-|-------------|-------|---------------|
-|R07| Doença|  Baixo - **2**|
-|R08| Saída de um membro | Médio - **3**|
-|R09| Entrada de um membro | Médio - **3**|
-|R10| Inexperiência| Médio - **3**|
-
-#7 Detalhamento de Projeto
+#6 Detalhamento de Projeto
 
 O projeto será desenvolvido utilizando linguagens de programação e ferramentas _Open Source_ (Código Aberto).
 O software será desenvolvido para ser utilizado na plataforma **Web**, utilizando as linguagens **PHP** para processamento de informações no servidor  com banco de dados **MySQL** e **Angular2** para o processamento de informações no cliente.
 
 
-##7.1 Armazenamento dos artefatos
+##6.1 Armazenamento dos artefatos
 
 Os artefatos gerados no projeto serão armazenados conforme o **Plano de Gerência de Configuração**. A partir do nível F do MPS.BR.
 
-#8 Monitoramento
+#7 Monitoramento
 
 Os artefatos gerados e modificados no projeto deverão ser monitorados ao longo do desenvolvimento, a fim de estabelecer se o plano de projeto está sendo seguido ou não.
 O monitoramento deve ser realizado pelo responsável indicado no item **Responsabilidades**, utilizando as ferramentas descritas na seção de recursos.
 
-#9 Manutenção
+#8 Manutenção
 
 Os pedidos de mudança deverão ser realizados utilizando o _Issues_ do repositório. As mudanças realizadas deverão ser documentadas no **Relatório de Mudanças** pelo responsável indicado na seção de **Responsabilidades**.
 
-#10 Aprovação Formal
+#9 Aprovação Formal
 
 A aprovação deverá ser realizada por todos os envolvidos no projeto.
