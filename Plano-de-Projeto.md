@@ -9,24 +9,10 @@ O `NOME_DO_PROJETO` oferecerá templates de documentos referentes ao modelo/meto
 
 ## 1.2. Estratégia Organizacional
 
-Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo incremental em conjunto com a metodologia SCRUM.
+Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo incremental em conjunto com a metodologia SCRUM. As modelagens, processos e detalhes da estrategia organizacional esta disponível no Processo de Gerencia de Projetos
 
-![Ciclo de Vida](http://s32.postimg.org/hv704k6ol/Estrat_gia_Organizacional_YGG.png)
+* **[Clique aqui]https://github.com/ronynogueiras/ilovedoc/blob/master/docs/Processo%20de%20Gerencia%20de%20Projetos.pdf)  para conferir o Processo e Estrategias em detalhes.**
 
-O ciclo de vida adotado é composto por:
-
-- Análise
- - Análise e correções para fases seguintes
-- Projeto
- - Planejamento da execução das fases seguintes
-- Implementação
- - Execução do planejamento
-- Verificação
- - Verificação da conformidade com o planejamento
-- Liberação
- - Entrega da versão para teste de aceitação
-
-Ao final do ciclo é realizada a **Liberação** de uma versão funcional do produto para o _Product Owner_ realizar o teste de aceitação, após a aceitação, a versão é colocada em produção, caso não haja aceitação pelo _Product Owner_, será avaliada as incosistências e realiazada as correções, e o ciclo de vida retorna ao início.
 
 ## 1.3 Detalhamento dos Artefatos
 
@@ -174,24 +160,27 @@ Os riscos identificados e descritos são relacionados à riscos de equipe e risc
 
 Este projeto possui como recursos humanos o grupo formado pelos alunos na disciplina de Gerência de Projeto. Os membros integrantes da equipe são descritos na seção **Responsabilidades**.
 
-##7.1 Responsabilidades
+##7.1 Responsabilidades e Papeis
 
 As responsabilidades foram atribuídas de acordo com a necessidade do projeto. As responsabilidades são descritas na tabela a seguir.
 
-|Nome | Responsabilidade|
+|Nome | Responsabilidade - Papel|
 |-----|---------------|
-| Gabriel Barbosa | Desenvolvedor |
-| Guilherme Caixeta | Gestor da Qualidade|
-| João Henrique | Desenvolvedor |
-| Lucas Vinicios | Desenvolvedor |
-| Pedro Victor | Gerente Configuração e Desenvolvedor |
-| Raphael Ferreira | Desenvolvedor |
-| Rony Nogueira | Gerente de Projeto e Desenvolvedor |
+| Gabriel Barbosa | Desenvolvedor - Dev.Team|
+| Guilherme Caixeta | Gestor da Qualidade - Dev.Team|
+| João Henrique | Desenvolvedor - Dev.Team |
+| Lucas Vinicios | Desenvolvedor - Dev.Team |
+| Pedro Victor | Gerente Configuração e Desenvolvedor - Dev.Team |
+| Raphael Ferreira | Desenvolvedor - Dev.Team |
+| Rony Nogueira | Gerente de Projeto e Desenvolvedor - Product Owner - Scrum Master |
 
 * **Desenvolvedor:** Responsável por desenvolver a aplicação **ILD**.
 * **Gestor da Qualidade:** Responsável por verificar os documentos produzidos e os que faltam produzir, de acordo com os níveis de maturidade do MPS.BR designados; Produzir relatórios que estão em falta.
 * **Gerente de Configuração:** Responsável pela configuração do projeto, pelo PGCS e pelo repositório.
 * **Gerente de Projeto:** Responsável pelo acompanhamento do Projeto, pelo PPR e pela designação das atividades para a equipe.
+* **Dev. Team - Equipe de desenvolvimento Scrum
+* **Product Owner - Gerente do Produto Scrum
+* **Scrum Master - Lider do projeto Scrum
 
 ##7.2 Riscos de Recursos Humanos
 
