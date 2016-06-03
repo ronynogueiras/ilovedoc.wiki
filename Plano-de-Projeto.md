@@ -11,7 +11,7 @@ O `NOME_DO_PROJETO` oferecerá templates de documentos referentes ao modelo/meto
 
 Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo incremental em conjunto com a metodologia SCRUM. As modelagens, processos e detalhes da estrategia organizacional esta disponível no Processo de Gerencia de Projetos
 
-* **[Clique aqui]https://github.com/ronynogueiras/ilovedoc/blob/master/docs/Processo%20de%20Gerencia%20de%20Projetos.pdf)  para conferir o Processo e Estrategias em detalhes.**
+* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/blob/master/docs/Processo%20de%20Gerencia%20de%20Projetos.pdf)  para conferir o Processo e Estrategias em detalhes.**
 
 
 ## 1.3 Detalhamento dos Artefatos
