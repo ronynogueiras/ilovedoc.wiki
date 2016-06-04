@@ -1,14 +1,25 @@
-Cronograma
-------
-versão 1.0
+# Cronograma
+
+| Nome | Data Inicial | Data Final | 
+|---|---|---|
+| Reunião Sprint Planning 1 | 20/05 | - |
+| Sprint 1 |  20/05 | 03/06  |
+| Reunião Sprint Planning 2 | 16/06 | - |
+| Sprint 2 | 17/06 | 01/07 |
+| Reunião Sprint Planning 3 | 07/07 | - |
+| Sprint 3 | 08/07 | 22/07 |
+
+| Nome | Data | Ferramenta | Horario | Equipe |
+|---|---|---|---|---|
+| Reunião Sprint Diaria | Todos os dias | Hangout | 23:00h - 23:15h | Todos colaboradores |
 
 # Planejamento da Equipe
 
 ##Horário
 
-As tabelas abaixo identificam a disponibilidade que cada membro da equipe tem ao longo das semanas de trabalho.
+As tabelas abaixo identificam a disponibilidade que cada membro da equipe tem ao longo da primeira Sprint.
 
-**Semana 23/05 - 29/05** (_Horários planejados sábado, dia 21/05_)
+**Semana 23/05 - 03/06** 
 
 | #             | Gabriel Barbosa | Guilheme Caixeta | João Henrique| Lucas Vinicios | Pedro Victor | Raphael Ferreira| Rony Nogueira|
 |---------------|-----------------|------------------|--------------|----------------|--------------|-----------------|--------------|
@@ -19,50 +30,24 @@ As tabelas abaixo identificam a disponibilidade que cada membro da equipe tem ao
 |**Sexta**      |-                |-                 |-             |-               | _2h_    | _1h_        |_1 h_      |
 |**Sábado**     | _2h_       |2h                 | _1h_     | _1:30h_     |-             |-                |_1h_      |
 |**Domingo**    |-                |1h                 |  _1h_    |  _1:30h_    | _0:30h_             |-                |_1h_      |
-|**Total**      | _**5 h/s**_     | _-_              |_**5 h/s**_   |_**5 h/s**_     |_**8 h/s**_   |_**5 h/s**_      |_**7 h/s**_   |
 
-**Semana 30/05 - 03/06** (_Horários a serem planejados domingo, dia 29/05_)
-
-| #             | Gabriel Barbosa | Guilheme Caixeta | João Henrique| Lucas Vinicios | Pedro Victor | Raphael Ferreira| Rony Nogueira|
-|---------------|-----------------|------------------|--------------|----------------|--------------|-----------------|--------------|
-|**Segunda**    |-                |-                 |-             | -              | _-_     | _-_        |_-_      |
-|**Terça**      |  _-_     |-                 | _-_    | _-_       |-             | _-_        |_-_      |
-|**Quarta**     |-                |-                 |-             | _-_       | _-_     | _-_        |_-_      |
-|**Quinta**     | _-_         |-                 | _-_     |-               | _-_    | _-_        |_-_      |
-|**Sexta**      |-                |-                 |-             |-               | _-_    | _-_        |_-_      |
-|**Total**      | _**...**_     | _-_              |_**...**_   |_**...**_     |_**...**_   |_**...**_      |_**...**_   |
-
-* _Sendo que:_
-	* **h -> hora(s)**;
-	* **s -> semana**.
 
 ##Atividades
 
 As tabelas abaixo identificam as atividades que cada membro realizará ou realizou ao longo das semanas de trabalho.
 
-**Semana 23/05 - 29/05**
+**Semana 23/05 - 03/06**
 
-| Responsável |Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
-|----|-----|----|----|
-|Gabriel|[Atividade](https://trello.com/c/WQCF2lyf)|||
-|Guilherme|[Atividade 1](https://trello.com/c/ZPf3ngvn), [Atividade 2](https://trello.com/c/990UP66K)|||
-|João|[Atividade](https://trello.com/c/t5vHL76J)|||
-|Lucas|[Atividade](https://trello.com/c/IxitjO78)|||
-|Pedro|[Atividade 1](https://trello.com/c/E1NWPg4Q), [Atividade 2](https://trello.com/c/mK2LhrnC)|||
-|Raphael|[Atividade](https://trello.com/c/iQks1O16)|||
-|Rony|[Atividade 1](https://trello.com/c/990UP66K), [Atividade 2](https://trello.com/c/EdmiaSVf)|||
+| Responsável |Atividades Designadas|Aprovação - Gerente de Projeto|
+|----|-----|----|
+|Gabriel|[Atividade](https://trello.com/c/WQCF2lyf)|Aprovado ||
+|Guilherme|[Atividade 1](https://trello.com/c/ZPf3ngvn/26-historia-de-usuario-13)|Aprovado ||
+|João|[Atividade](https://trello.com/c/t5vHL76J)| Aprovado ||
+|Lucas|[Atividade](https://trello.com/c/IxitjO78)|Aprovado ||
+|Pedro|[Atividade 1](https://trello.com/c/E1NWPg4Q), [Atividade 2](https://trello.com/c/mK2LhrnC)|Aprovado ||
+|Raphael|[Atividade](https://trello.com/c/iQks1O16)|Aprovado ||
+|Rony|[Atividade 1](https://trello.com/c/990UP66K), [Atividade 2](https://trello.com/c/EdmiaSVf)|Aprovado ||
 
-**Semana 30/05 - 03/06**
-
-|Responsável|Atividades Designadas|Aprovação - Gerente de Projeto| Aprovação - Gerente de Configuração|
-|----|-----|----|----|
-|Gabriel|_Link da atividade no Trello_|||
-|Guilherme|_Link da atividade no Trello_|||
-|João|_Link da atividade no Trello_|||
-|Lucas|_Link da atividade no Trello_|||
-|Pedro|_Link da atividade no Trello_|||
-|Raphael|_Link da atividade no Trello_|||
-|Rony|_Link da atividade no Trello_|||
 
 * **Observação:** A aprovação do **Gerente de Projeto** implica nas observações quanto às atividades realizadas e o prazo de finalização das mesmas, conforme acordado com cada membro, que o tempo de trabalho que seria de no minímo 5 (cinco) horas por semana e com esse tempo seria possível produzir artefatos no Projeto. A aprovação do **Gerente de Configuração** se dá a partir da análise se cada membro seguiu rigorosamente o _Programa de Gerência de Configuração_ e todos os demais tópicos contidos neste _PGCS_.
 * A aprovação é realizada um dia após terminar a semana de trabalho.
