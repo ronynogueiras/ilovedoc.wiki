@@ -1,6 +1,56 @@
-Neste documento é apresentado o relatório de atividades desenvolvidas pelos integrantes do grupo ao longo da semana, portanto, este documento será atualizado diariamente pelo Gerente de Projeto a fim de monitorar as atividades desenvolvidas.
-Os horários de desenvolvimento de cada integrante da equipe pode ser conferido no [Planejamento de Horários](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Atividades).
 * Observação: Definições e acrônimos podem ser consultados [clicando aqui](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Projeto)
+
+#1 Checklist de Acompanhamento 
+
+|Questões|
+|----|
+|1. As atividades foram executadas de acordo com o planejamento?|
+|2. O orçamento gasto neste período está conforme o orçamento estimado?|
+|3. O envolvimento dos interessados ocorreu conforme planejado?|
+|4. O armazenamento, backup e distribuição dos dados relevantes foram feitos conforme planejado?|
+|5. As prioridades dos riscos definidos permaneceram constantes?|
+|6. O escopo (incluindo requisitos) do projeto permaneceu o mesmo?|
+|7. Os Recursos Humanos sofreram alguma perda ou incidente ou permanece o mesmo?|
+
+|Acompanhamento primeiro Sprint|
+|----|
+|1. Sim, de acordo com o nosso processo e plano de projeto o cronograma e marcos definidos foram alcançados|
+|2. Sim, nosso orçamento é livre de custos de acordo com ferramentas e ambientes utilizados, como definido no plano|
+|3. Sim, tudo ocorreu conforme planejado, o envolvimento necessário para primeira sprint foi obtido |
+|4. Sim, os dados relevantes foram configurados e de acordo com o esperado e tudo esta integro |
+|5. Sim, como o escopo e requisitos do projeto não foram alterados e não houve nenhum incidente, portanto os riscos continuam os mesmos|
+|6. Sim, não houve alteração no escopo do projeto|
+|7. Os monitoramento dos Recursos Humanos não apontou nenhuma alteração ou incidente nos recursos disponíveis|
+
+#2 Monitoramento de Riscos
+
+|Riscos| | | | 
+|-----|----|----|----|
+|Risco|Concretizados|Eliminados|Não concretizado|
+|R01| | | X |
+|R02| | | X |
+|R03| | | X |
+|R04| | | X |
+|R05| | | X |
+|R06| | | X |
+|R07| | | X |
+|R08| | | X |
+|R09| | | X |
+|R10| | | X |
+
+|Novos riscos surgiram?| Sim | Não | Descrição|
+|----|----|---|---|
+|- | | X | - |
+
+#3 Revisões 
+
+|Revisão| Data | Resultado
+|---|---|---|
+|R Marco Sprint 1 | 03/06 | Sucesso |
+|R Marco Sprint 2 | 17/06 | A Realizar |
+|R Marco Sprint 3 | 22/06 | A Realizar |
+
+#Atividades e Tarefas detalhadas
 
 **Data: 23/05/2016**
 
