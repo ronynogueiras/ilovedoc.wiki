@@ -183,8 +183,8 @@ O software será desenvolvido para ser utilizado na plataforma **Web**, utilizan
 Os artefatos referentes a este projeto estão armazenados na Wiki e no GitHub, e para os codigos foi utilizado o Cloud9, segue em anexo o link dos repositórios:
 
 * **[Clique aqui](https://github.com/ronynogueiras/ilovedoc)  para conferir o diretório no GitHub.**
-* **[Clique aqui](https://https://github.com/ronynogueiras/ilovedoc/wiki)  para conferir o diretório no Wiki.**
-* **[Clique aqui](https://https://https://c9.io/)  para conferir o diretório no Cloud9**
+* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/wiki)  para conferir o diretório no Wiki.**
+* **[Clique aqui](https://https://c9.io/)  para conferir o diretório no Cloud9**
 
 ##8.2 Controle de acesso
 
@@ -251,6 +251,8 @@ Com base na avaliação do plano de projeto, consideramos que o projeto é viav�
 | Tempo | Sim | |
 | Técnico | Sim | |
 
-#11 Aprovação Formal
+#12 Aprovação Formal
 
-A aprovação deverá ser realizada por todos os envolvidos no projeto.
+O Plano de Projeto foi aprovado por todos colaboradores
+
+* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/blob/master/docs/Aprovacao.jpg)  para conferir a Aprovação no GitHub.**
