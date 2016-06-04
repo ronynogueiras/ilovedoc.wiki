@@ -4,14 +4,17 @@
 |---|---|---|
 | Reunião Sprint Planning 1 | 20/05 | - |
 | Sprint 1 |  20/05 | 03/06  |
+|Revisão Sprint Marco 1 | 03/06 | - |
 | Reunião Sprint Planning 2 | 16/06 | - |
 | Sprint 2 | 17/06 | 01/07 |
+|Revisão Sprint Marco 2 | 01/07 | - |
 | Reunião Sprint Planning 3 | 07/07 | - |
 | Sprint 3 | 08/07 | 22/07 |
+|Revisão Sprint Marco 3 | 22/07 | - |
 
 | Nome | Data | Ferramenta | Horario | Equipe |
 |---|---|---|---|---|
-| Reunião Sprint Diaria | Todos os dias | Hangout | 23:00h - 23:15h | Todos colaboradores |
+| Reunião Scrum Diaria | Todos os dias | Hangout | 23:00h - 23:15h | Todos colaboradores |
 
 # Planejamento da Equipe
 
