@@ -239,6 +239,18 @@ O monitoramento deve ser realizado pelo responsável indicado no item **Responsa
 
 Os pedidos de mudança deverão ser realizados utilizando o _Issues_ do repositório. As mudanças realizadas deverão ser documentadas no **Relatório de Mudanças** pelo responsável indicado na seção de **Responsabilidades**.
 
+#11 Análise de Viabilidade
+
+Com base na avaliação do plano de projeto, consideramos que o projeto é viavél nos seguintes aspectos:
+
+| Aspecto | Viável? | Se não, porquê? |
+|-----------|---------|---------|
+| Comercial | Sim | |
+| Financeiro | Sim | |
+| Humano | Sim | |
+| Tempo | Sim | |
+| Técnico | Sim | |
+
 #11 Aprovação Formal
 
 A aprovação deverá ser realizada por todos os envolvidos no projeto.
