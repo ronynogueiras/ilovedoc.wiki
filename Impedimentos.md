@@ -1,6 +1,6 @@
 ### Finalidade 
 
-Este documento possui a finalidade de identificar impedimentos durante o desenvolvimento e propor possíveis soluções para os impedimentos.
+Este documento possui a finalidade de identificar impedimentos durante o desenvolvimento e propor possíveis soluções.
 
 ### Impedimentos 
 
