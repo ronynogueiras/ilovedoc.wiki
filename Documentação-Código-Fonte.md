@@ -17,10 +17,4 @@ Este documento apresenta a documentação do código fonte implementado no proje
     - [app.js]()
 - [index.php]() 
 
-####  config
 
-#####  config.php
---- 
-`conexaoBancoDados()`
-
-Responsável por realizar a conexão com o Banco de Dados da Aplicação.
