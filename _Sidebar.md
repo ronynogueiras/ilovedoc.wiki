@@ -7,7 +7,7 @@
  - [Revisão Sprint](https://github.com/ronynogueiras/ilovedoc/wiki/Revis%C3%A3o-Sprint)
  - [Retrospectiva Sprint](https://github.com/ronynogueiras/ilovedoc/wiki/Retrospectiva-Sprint)
  - [Impedimentos](https://github.com/ronynogueiras/ilovedoc/wiki/Impedimentos)
- - [Gerência de Configuração]()
+ - [Gerência de Configuração](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)
  - [Aprovação Formal](https://github.com/ronynogueiras/ilovedoc/wiki/Aprova%C3%A7%C3%A3o-Formal)
 - Implementação
  - [Estrutura do Projeto](https://github.com/ronynogueiras/ilovedoc/wiki/Estrutura-do-Projeto)
