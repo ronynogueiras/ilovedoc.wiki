@@ -1,6 +1,7 @@
 - [Apresentação](https://github.com/ronynogueiras/ilovedoc/wiki/Apresenta%C3%A7%C3%A3o-I-Love-Documentation)
 - Gerência
  - [Documento Visão](https://github.com/ronynogueiras/ilovedoc/wiki/Documento-Vis%C3%A3o)
+ - [Cronogramas](https://github.com/ronynogueiras/ilovedoc/wiki/Cronogramas)
  - [Backlog do Produto](https://github.com/ronynogueiras/ilovedoc/wiki/Backlog-do-Produto)
  - [Backlog dos Sprints](https://github.com/ronynogueiras/ilovedoc/wiki/Backlog-dos-Sprints)
  - [Reunião Diária](https://github.com/ronynogueiras/ilovedoc/wiki/Reuni%C3%A3o-Di%C3%A1ria)
