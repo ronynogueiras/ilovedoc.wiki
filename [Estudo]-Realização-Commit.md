@@ -7,7 +7,7 @@ Para passar as criações/modificações de código do Ambiente de Desenvolvimen
 
 #### No prompt do Cloud 9:
 
-![prompt.PNG](C:\Users\pedro.lopes\Desktop\prompt.PNG)
+![prompt.PNG](https://github.com/ronynogueiras/ilovedoc/blob/sprint3/static/img/prompt.PNG?raw=true)
 
 1. Digite **git pull origin sprint3** - `Enter`;
 2. Agora, digite **git status** e verifique quais os arquivos que foram alterados (_modified_) `Changes not staged for commit` e/ou criados `Untracked files`;
