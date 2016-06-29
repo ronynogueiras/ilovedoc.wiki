@@ -16,5 +16,5 @@ Para passar as criações/modificações de código do Ambiente de Desenvolvimen
 5. E por fim **git push origin HEAD:sprint3**. Digite seu usuário e sua senha do Git e aperte `Enter`;
 6. Verifique se não ocorreu nenhum erro e se os arquivos estão no repositório, na branch sprint3, no GitHub;
 
-
+**OBSERVAÇÃO: No momento em que for adicionar as alterações/criações, não adicione o arquivo `modified:   config/config.php` porque este arquivo serve apenas para seu ambiente e qunado os demais integrantes forem fazer o "pull", atualizar os ambientes de desenvolvimento, devem ter os respectivos nomes no arquivo 'config.php' e não o seu.**
 
