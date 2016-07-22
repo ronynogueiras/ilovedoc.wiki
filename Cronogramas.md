@@ -16,7 +16,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 | CRON2 | Sprint  | Toda Equipe |  23/07/2016 a 25/07/2016 | 10 |
 | CRON3 | Revisão Sprint | Toda Equipe |  26/07/2016 | 3 | 
 | CRON4 | Correção Sprint | Toda Equipe |  26/07/2016 a 27/07/2015 | 8 |
-| CRON4 | Entrega Sprint | Toda Equipe |  27/07/2015 | 1 | 
+| CRON5 | Entrega Sprint | Toda Equipe - Adriana |  27/07/2015 | 1 | 
 
 ### Metria dos Esforços
 
@@ -54,8 +54,15 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 | Status | A se realizar |
 | Data | 26/07/2016 a 27/07/2015 |
 | Participantes | Toda a Equipe |
-| Atividades | Realizar correções nos artefatos para que seja satisfeitos os requisitos estabelecidos no check list do processo de qualidade. Reaplicação do check list de qualidade para averiguação das conformidades
- |
+| Atividades | Realizar correções nos artefatos para que seja satisfeitos os requisitos estabelecidos no check list do processo de qualidade. Reaplicação do check list de qualidade para averiguação das conformidades |
+
+|  CRON5  | |
+|---|---|
+| Marco | Entrega Sprint |
+| Status | A se realizar |
+| Data | 27/07/2015 |
+| Participantes | Toda a Equipe - Adriana |
+| Atividades | Realizar a entrega do projeto |
 
 ### Cronograma dos Recursos Humanos
 
