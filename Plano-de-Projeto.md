@@ -1,3 +1,6 @@
+------
+versão 1.7
+
 # 1. Escopo do Projeto
 
 A criação deste projeto tem o objetivo de auxiliar empresas e alunos na criação da documentação, controle, comunicação e execução de projetos de software em diferentes modelos/guias de implementação. Inicialmente a ferramenta disponiblizará os recursos de identificação do processo mais adequado para a empresa seguindo uma série de diretrizes pré-estabelecidas, modelos de implementação como MPS.Br Nível G e o desenvolvimento de um projeto utilizando a metodologia SCRUM.
