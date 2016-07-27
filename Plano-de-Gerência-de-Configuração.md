@@ -51,7 +51,7 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 
 **Local de Armazenamento e formato de documentos**: Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório, estarão disponiveis na coluna à direita da tela que vemos, com o devido nome associado ao seu conteúdo, como explicado anteriormente.
 
-* **Observações:**
+#####Observações:
 	* Os artefatos produzidos deverão ter um breve comentário, identificando o que foi produzido ou alterado.
 	* Antes de cada "Commit" é obrigatório a comunicação com todo o grupo, via rede social, que será enviada uma alteração ou uma produção de artefato no repositório. Isso serve para que o repositório se mantenha sempre bem organizado.
 	* A revisão dos artefatos produzidos por cada integrante da equipe deverá ser realizada pelo _GP_ ou _GC_ (preferencialmente), **antes** de cada "Commit", verificando se é necessária a inclusão de tal artefato no repositório e se a identificação e descrição do mesmo está em conformidade com o seu conteúdo e com o que é proposto neste PGCS.
@@ -64,6 +64,17 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 
 O processo para requerimento de mudanças é descrito na imagem abaixo:
 ![Mudanca.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Mudanca.png?raw=true)
+
+## Baselines
+Baselines provêm um padrão oficial em que o trabalho subsequente é baseado e onde apenas mudanças autorizadas são feitas. As linhas de base geradas no projeto estão descritas na Tabela abaixo.
+
+|Baseline|Descrição|Padrão|Autorização|
+|--------|---------|------|-----------|
+|Requisitos|Criada após o fechamento dos requisitos/hitórias para o Projeto e Sprints a se realizarem|REQ_SPRINT_X|Gerente de Projeto|
+|Entregas|Criada a cada entrega do Software|DEV_SPRINT_X|Gerente de Projeto|
+|Documentos|Criada após a aprovação de um documento|DOC_SPRINT_X|Gerente de Projeto|
+
+* **X** > Número relacionada à Sprint.
 
 
 # Limitações que afetam o PGCS
