@@ -93,7 +93,7 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
 As atividades previstas para serem executadas no desenvolvimento do produto são:
 	
 1. Realizar Checklist de Qualidade
-  * Uma vez em cada Sprint, na etapa de Revisão da Sprint apos a execução da sprint, fica estipulado para o gerente de qualidade executar o checklist de qualidade em todos artefatos do projeto
+  * Uma vez em cada Sprint, na etapa de Correção da Sprint apos a execução da sprint, fica estipulado para o gerente de qualidade executar o checklist de qualidade em todos artefatos do projeto
 2. Satisfação dos parâmetros do Checklist
   * Fica estipulado pelo Gerente de Qualidade a avaliação de adequação dos artefatos de acordo com  os parâmetros do checklist
 3. Artefato Satisfatório
@@ -102,11 +102,6 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
   * Quando o artefato não satisfaz algum item do checklist de gerencia de qualidade o mesmo é reprovado
 5. Refatoração do Artefato
   * Caso o artefato tenha sido satisfatório o processo é finalizado na etapa 3, caso o artefato seja não satisfatório, fica estipulado a etapa de Refatoração do Artefato. Onde é criado um cartão de não conformidade na ferramenta Trello, e este encaminhado ao Gerente de Projetos para ser reencaminhado a equipe responsável, onde este cartão aponta as irregularidades do artefato para que o mesmo seja refatorado, e então apos refatoração o artefato passa por um novo ciclo de qualidade voltando para a primeira etapa, a de Realizar Checklist de Qualidade.
-   
-  
-### Recursos
-
-Os recursos para o desenvolvimento do produto, como ferramentas e estudos devem ser definidos na documentação do projeto, de modo que esteja em conformidade com as [Diretrizes](#diretrizes) definidas no processo.
 
 
 ##Processo de Elicitação dos Requisitos
@@ -174,3 +169,11 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
 </table>
 ##Artefatos Produzidos:
 Cartões da ferramenta trello.com.
+
+
+   
+  
+### Recursos
+
+Os recursos para o desenvolvimento do produto, como ferramentas e estudos devem ser definidos na documentação do projeto, de modo que esteja em conformidade com as [Diretrizes](#diretrizes) definidas no processo.
+
