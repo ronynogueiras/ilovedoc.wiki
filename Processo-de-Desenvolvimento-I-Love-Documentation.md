@@ -109,3 +109,41 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
 ### Recursos
 
 Os recursos para o desenvolvimento do produto, como ferramentas e estudos devem ser definidos na documentação do projeto, de modo que esteja em conformidade com as [Diretrizes](#diretrizes) definidas no processo.
+
+###Processo de Elicitação do Requisitos
+
+Segue abaixo as atividades que deverão ser seguidas para efetuar o levantamento de requisitos junto ao **Product Owner**, como pricipal conhecedor dos requisitos o Product Owner fará neste processo o papel de fornecedor dos requisitos.
+***
+**Atividas a serem executadas para Elicitação de ***NOVOS*** Requisitos:**
+|nº|Descrição|
+|---|------------------------------------------------|
+|01|Entrevista com **Product Owner**|
+|02|Capturar os requisitos funcionais como **Product Owner**|
+|03|Documentar as histórias de usuário e documentar ultilizando as diretrizes de documentação|
+|04|Após levantamento de história com o usuário reunir-se com o **Scrum Master**, para acetar os pontos: análise de impacto, viabilidade, prazo estimado|
+|05|Reunir-se com a equipe para obter comprometimento da equipe para com as histórias levantadas|
+**Atividas a serem executadas para  ***Mudança de Requisitos***:**
+|nº|Descrição
+|---|------------------------------------------------|
+|01|Conversa/Entrevista com **Product Owner**, junto com **Scrum Master**|
+|02|Verificar quanto(s) requisito(s) sofreram alterações|
+|03|Localizar todos os requisitos que sofreram alterações e corrigir os cartões na ferramenta trello.com|
+|04|Reunir-se com a equipe para obter comprometimento da equipe para com as histórias que sofreram alteração|
+
+**Atividas a serem executadas para  ***Acompanhamento dos Requisitos***:**
+|nº|Descrição
+|---|------------------------------------------------|
+|01|Semanalmente, analisar quais requisitos foram desenvolvidos|
+|02|Quais requisitos foram alterados|
+|03|Comunicar ao Scrum Master sobre qualquer atrazo, na entrega de qualquer requisito|
+|04| Verificar concistencia dos requisitos entregues.|
+***
+**Diretrizes - Documentação dos Requisitos:** Para a documentação dos requisitos, este processo usara da estratégia de cartões, sendo estes cartões a única maneira de documentar requisitos, funcionais e não-funcionais, e vedado qualquer outra forma de documentação de requisitos. Para auxilio na documentação deverá necessáriamente usar da ferramenta trello.com, pois a mesma auxilia a criação de cartões. Para controle data, nivel de urgência, responável  deverá ser ultilizado os recursos da ferramenta trello.com. Para rastreabilidade deverá ser associado o link do commit junto ao comentário do requisito concluído.
+
+**Todos os cartões deverão obrigátoriamente segui o seguinte Layout**
+|ID|Descrição|
+|---|------------------------------------------------|
+|001|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|
+**Artefatos Produzidos:**
+***
+Cartões da ferramenta trello.com.
