@@ -25,7 +25,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON1  | |
 |---|---|
-| Marco | Reunião Sprint Planning  |
+| Marco | Sprint Planning - [Evidencia do Marco](https://trello.com/c/CEDL4MZo)  |
 | Status | Em andamento |
 | Data | 20/07/2016 a 22/07/2016 |
 | Participantes | Toda a Equipe |
@@ -33,7 +33,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON2  | |
 |---|---|
-| Marco | Sprint  |
+| Marco | Sprint -  [Evidencia do Marco](https://trello.com/c/k2122ERR) |
 | Status | A se realizar |
 | Data | 23/07/2016 a 25/07/2016 |
 | Participantes | Toda a Equipe |
@@ -41,7 +41,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON3  | |
 |---|---|
-| Marco | Correção Sprint 1 |
+| Marco | Correção Sprint - [Evidencia do Marco](https://trello.com/c/ozOY2D7R) |
 | Status | A se realizar |
 | Data | 26/07/2016 a 27/07/2015 |
 | Participantes | Toda a Equipe |
@@ -49,7 +49,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON4  | |
 |---|---|
-| Marco | Entrega Sprint |
+| Marco | Entrega Sprint - Não Necessita Evidencia |
 | Status | A se realizar |
 | Data | 27/07/2015 |
 | Participantes | Toda a Equipe - Adriana |
