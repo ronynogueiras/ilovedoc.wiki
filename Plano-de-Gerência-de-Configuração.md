@@ -1,6 +1,6 @@
 Plano de Gerência de Configuração
 ------
-versão 1.3
+versão 1.4
 
 # Introdução
 
@@ -69,7 +69,7 @@ As atividades desempenhadas pelos membros da equipe podem sofrer alterações do
 
 # Organização do Projeto
 
-A GCS possui uma organização de papéis e responsabilidades de total importância para um bom controle de todos os produtos gerados no decorrer do desenvolvimento. O Gerente de Configuração de Software é aquele responsável por gerenciar e coordenar a equipe de Gerência de Configuração de Software. O desenvolver, que será aquele responsável por produzir os produtos que serão gerenciados e controlados.
+A GCS possui uma organização de papéis e responsabilidades de total importância para um bom controle de todos os produtos gerados no decorrer do desenvolvimento. O Gerente de Configuração de Software é aquele responsável por gerenciar e coordenar a equipe de Gerência de Configuração de Software. O desenvolvedor, que será aquele responsável por produzir os produtos que serão gerenciados e controlados.
 
 # Treinamentos
 
