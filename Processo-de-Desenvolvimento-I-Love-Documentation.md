@@ -5,9 +5,11 @@
 2. [Escopo](#escopo)
 3. [Políticas](#pol%C3%ADticas)
 4. [Diretrizes](#diretrizes)
-5. [Processo](#processo)
-6. [Atividades](#atividades)
-7. [Recursos](#recursos)
+5. [Processo do Projeto](#processo do Projeto)
+6. [Atividades do Processo do Projeto](#atividades do Processo do Projeto)
+7. [Processo de Qualidade](#processo de Qualidade)
+8. [Atividades do Processo  de Qualidade](#atividades do Processo de Qualidade)
+9. [Recursos](#recursos)
 
 
 --- 
@@ -45,11 +47,11 @@ As diretrizes definidas são:
 - Responsabilidades
   - As responsabilidades dos envolvidos deve ser definida e disponiblizada para todos os envolvidos
 
-### Processo 
+### Processo do Projeto
 
 ![Processo](https://s32.postimg.org/mvjr80o45/Processo_ILDv_1_1.png)
 
-### Atividades
+### Atividades do Processo do Projeto
 	
 As atividades previstas para serem executadas no desenvolvimento do produto são:
 	
@@ -82,6 +84,27 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
 - **Entrega do Produto**
   - Realização da entrega de funcionalidades que agregam valor ao projeto
   - Saída: _Novas funcionalidades_
+
+
+### Processo de Qualidade
+
+![Processo](https://s31.postimg.org/cv1kg4l8r/bpmngqa.jpg)
+
+### Atividades do Processo de Qualidade
+	
+As atividades previstas para serem executadas no desenvolvimento do produto são:
+	
+1. Realizar Checklist de Qualidade
+  * Uma vez em cada Sprint, na etapa de Revisão da Sprint apos a execução da sprint, fica estipulado para o gerente de qualidade executar o checklist de qualidade em todos artefatos do projeto
+2. Satisfação dos parâmetros do Checklist
+  * Fica estipulado pelo Gerente de Qualidade a avaliação de adequação dos artefatos de acordo com  os parâmetros do checklist
+3. Artefato Satisfatório
+  * Quando satisfatório é finalizado o processo de qualidade e o artefato é aprovado pelo Gerente de Qualidade
+4. Artefato Não Satisfatório
+  * Quando o artefato não satisfaz algum item do checklist de gerencia de qualidade o mesmo é reprovado
+5. Refatoração do Artefato
+  * Caso o artefato tenha sido satisfatório o processo é finalizado na etapa 3, caso o artefato seja não satisfatório, fica estipulado a etapa de Refatoração do Artefato. Onde é criado um cartão de não conformidade na ferramenta Trello, e este encaminhado ao Gerente de Projetos para ser reencaminhado a equipe responsável, onde este cartão aponta as irregularidades do artefato para que o mesmo seja refatorado, e então apos refatoração o artefato passa por um novo ciclo de qualidade voltando para a primeira etapa, a de Realizar Checklist de Qualidade.
+   
   
 ### Recursos
 
