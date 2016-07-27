@@ -57,8 +57,6 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 	* A revisão dos artefatos produzidos por cada integrante da equipe deverá ser realizada pelo _GP_ ou _GC_ (preferencialmente), **antes** de cada "Commit", verificando se é necessária a inclusão de tal artefato no repositório e se a identificação e descrição do mesmo está em conformidade com o seu conteúdo e com o que é proposto neste PGCS.
 	* Todos deverão realizar o "Pull" para atualizar o repositório antes de realizar o "Commit" e "Push".
 
-![Configuracao.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Configuracao.png?raw=true)
-
 
 ## Configuração e Controle de Mudança
 

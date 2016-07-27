@@ -5,14 +5,10 @@
 2. [Escopo](#escopo)
 3. [Políticas](#pol%C3%ADticas)
 4. [Diretrizes](#diretrizes)
-5. [Processo do Projeto](#processo do Projeto)
-6. [Atividades do Processo do Projeto](#atividades do Processo do Projeto)
-7. [Processo de Qualidade](#processo de Qualidade)
-8. [Atividades do Processo  de Qualidade](#atividades do Processo de Qualidade)
-9. [Recursos](#recursos)
-10. [Processo de Elicitação dos Requisitos](#Processo de Elicitação dos Requisitos)
-
-
+5. [Processo do Projeto](#processo-do-projeto)
+6. [Processo de Qualidade](#processo-de-qualidade)
+7. [Processo de Elicitação dos Requisitos](#processo-de-elicita%C3%A7%C3%A3o-dos-requisitos)
+8. [Processo da Gerência de Configuração](#processo-da-ger%C3%AAncia-de-configura%C3%A7%C3%A3o)
 --- 
 
 ### Propósito
@@ -48,7 +44,7 @@ As diretrizes definidas são:
 - Responsabilidades
   - As responsabilidades dos envolvidos deve ser definida e disponiblizada para todos os envolvidos
 
-### Processo do Projeto
+## Processo do Projeto
 
 ![Processo](https://s32.postimg.org/mvjr80o45/Processo_ILDv_1_1.png)
 
@@ -87,7 +83,7 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
   - Saída: _Novas funcionalidades_
 
 
-### Processo de Qualidade
+## Processo de Qualidade
 
 ![Processo](https://s31.postimg.org/cv1kg4l8r/bpmngqa.jpg)
 
@@ -112,11 +108,11 @@ As atividades previstas para serem executadas no desenvolvimento do produto são
 Os recursos para o desenvolvimento do produto, como ferramentas e estudos devem ser definidos na documentação do projeto, de modo que esteja em conformidade com as [Diretrizes](#diretrizes) definidas no processo.
 
 
-#Processo de Elicitação dos Requisitos
+##Processo de Elicitação dos Requisitos
 
 Segue abaixo as atividades que deverão ser seguidas para efetuar o levantamento de requisitos junto ao **Product Owner**, como pricipal conhecedor dos requisitos o Product Owner fará neste processo o papel de fornecedor dos requisitos.
-***
-##Atividas a serem executadas para Elicitação de **NOVOS** Requisitos:
+
+###Atividas a serem executadas para Elicitação de **NOVOS** Requisitos:
 <table>
 <tr><td>nº</td><td>Descrição</td></tr>
 <tr><td>01</td><td>Entrevista com **Product Owner**</td></tr>
@@ -142,7 +138,33 @@ Segue abaixo as atividades que deverão ser seguidas para efetuar o levantamento
 <tr><td>04</td><td>Verificar concistencia dos requisitos entregues.</td></tr>
 </table>
 ***
+
 **Diretrizes - Documentação dos Requisitos:** Para a documentação dos requisitos, este processo usara da estratégia de cartões, sendo estes cartões a única maneira de documentar requisitos, funcionais e não-funcionais, e vedado qualquer outra forma de documentação de requisitos. Para auxilio na documentação deverá necessáriamente usar da ferramenta trello.com, pois a mesma auxilia a criação de cartões. Para controle data, nivel de urgência, responável  deverá ser ultilizado os recursos da ferramenta trello.com. Para rastreabilidade deverá ser associado o link do commit junto ao comentário do requisito concluído.
+
+
+##Processo da Gerência de Configuração
+![Configuracao.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Configuracao.png?raw=true)
+
+### Atividades do Processo de Gerência de Configuração
+	
+As atividades previstas para serem executadas no desenvolvimento do produto são:
+	
+1. Realizar estabelecer um Sistema de Gerência de Configuração é mantido
+  * A utilização do Github com auxílio do GitKraken são nossas ferramentas de repositório para Controle da Configuração;
+2. Os itens de configuração são identificados com base em critérios estabelecidos
+  * No Inicío do Sprint 3 fora estabelecido um Plano de Gerência de Configuração a se seguir, contendo todas as instruções e padrões a serem seguidos;
+3. Baseline dos Itens de Configuração
+  * Quando necessário e/ou ao final de cada Sprint o Gerente de Configuração ou o Gerente de Projeto estabelecem Baselines ao longo do Projeto;
+  * Estas estão especificados no Plano de Gerência de Configuração; 
+4. Registro e disponibilização das Baselines
+  * As baselines serão criadas e disponibilizadas no repositório para todos os membros do Projeto;
+5.  Mudanças nos itens de configuração são controladas
+	* Caso haja necessidade de solictar mudança, o membro da equipe solicitará via Trello para os Gerentes do Projeto, tal mudança, que será analisada, aprova ou rejeitada e posteriormente implementada, vislumbrando possíveis impactos;
+6.  O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados
+	* Os Gerentes ficam a par a cada manuseio do repositório;
+7.  Conferências são realizadas para verificação
+	* O Gerente de Configuração de tempos em tempos analisa o andamento do projeto, a fim de averiguar se os padrões definidos no Plano de Gerência de Configuração estão sendo seguidos.
+
 
 ## Todos os cartões deverão obrigátoriamente segui o seguinte Layout
 <table>
