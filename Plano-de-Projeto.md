@@ -1,5 +1,5 @@
 ------
-versão 1.8
+versão 1.8.1
 
 # 1. Escopo do Projeto
 
@@ -74,7 +74,7 @@ Neste projeto são utilizadas as seguintes ferramentas:
 
 A estimativa de tempo de execução de uma atividade é realizada utilizando a técnica de Planning Poker, levando em consideração a competência e a importância/prioridade da atividade definidas pelo _Product Owner_ 
 
-Para um detalhamento sobre a técnica utilizada para a estimativa de esforço na execução das atividades [clique aqui](https://www.planningpoker.com/).
+Para um detalhamento sobre a técnica utilizada para a estimativa de esforço na execução das atividades [clique aqui](https://tipratica.wordpress.com/2012/01/04/planning-poker/).
 
 ##6.2 Custos
 
