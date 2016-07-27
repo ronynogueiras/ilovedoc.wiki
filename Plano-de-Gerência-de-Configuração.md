@@ -46,7 +46,7 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 * VERSÃO X.Y
 	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo.
 * Dono do Artefato
-        * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO", PO (Product Owner).
+ * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO", PO (Product Owner).
 
 Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório.
 
