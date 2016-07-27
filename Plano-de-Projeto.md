@@ -16,23 +16,12 @@ Para o desenvolvimento deste projeto foi escolhido o ciclo de vida iterativo inc
 
 #3 Cronograma
 
-O cronograma do projeto é definido levando em consideração a disponibilidade da equipe e o ciclo de vida adotado para o desenvolvimento. As estimativas de cronograma são definidas abaixo:
+O cronograma esta definido no artefato [Cronograma e Marcos do Projeto](https://github.com/ronynogueiras/ilovedoc/wiki/Cronogramas-e-Marcos-do-Projeto)
 
-| Etapa | Tempo Estimado |
-|--------|--------|
-| Análise | 1 semana |
-| Projeto | 3 semanas |
-| Construção | 4 semanas |
-| Testes | 1 semana |
-
-O projeto terá início em 23/05/2016 e deverá ser encerrado ao final da disciplina de Gerência de Projeto.
-
-* **[Clique aqui](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Atividades)  para conferir o cronograma em detalhes.**
 
 #4 Pontos de Controle e Marcos 
 
-Os pontos de controle são definidos para que ocorram entre a transição das fases do ciclo de vida do software, que foi descrito na Estratégia Organizacional.
-
+Os Pontos de Controle e Marcos do Projeto esta definido no artefato [Cronograma e Marcos do Projeto](https://github.com/ronynogueiras/ilovedoc/wiki/Cronogramas-e-Marcos-do-Projeto)
 #5 Riscos
 
 Nesta seção são apresentados métricas e tipos de riscos que podem afetar o desenvolvimento do produto de software.
