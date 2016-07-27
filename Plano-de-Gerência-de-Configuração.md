@@ -45,7 +45,7 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 * Nome Artefato
 	* Deverá ser adicionado um identificador único ao artefato, para que seja de fácil identificação na Wiki do Repositório; Este terá sua nomenclatura como um Substantivo Simples ou Composto.
 * versão X.Y
-	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo, logo após o Título.
+	* Os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo, logo após o Título caso o artefato seja um Plano.
 * Dono do Artefato
  * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO".
 
