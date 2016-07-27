@@ -21,11 +21,15 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 ***Neste campo precisamos definir uma métrica para os esforços de trabalho em relação a Sprint, a professora pediu essa métrica de esforço***
 
+### Pontos de Controle, Marcos e Detalhamentos
+
+Fica estipulado os Pontos de Controle pelas atividades da ferramenta Trello onde há um cartão de Marco para cada respectivo Ponto de Controle
+
 ## Detalhadamento do cronograma
 
 |  CRON1  | |
 |---|---|
-| Marco | Sprint Planning - [Evidencia do Marco](https://trello.com/c/CEDL4MZo)  |
+| Ponto de Controle-Marco | Sprint Planning - [Evidencia do Marco](https://trello.com/c/CEDL4MZo)  |
 | Status | Em andamento |
 | Data | 20/07/2016 a 22/07/2016 |
 | Participantes | Toda a Equipe |
@@ -33,7 +37,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON2  | |
 |---|---|
-| Marco | Sprint -  [Evidencia do Marco](https://trello.com/c/k2122ERR) |
+| Ponto de Controle-Marco | Sprint -  [Evidencia do Marco](https://trello.com/c/k2122ERR) |
 | Status | A se realizar |
 | Data | 23/07/2016 a 25/07/2016 |
 | Participantes | Toda a Equipe |
@@ -41,7 +45,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON3  | |
 |---|---|
-| Marco | Correção Sprint - [Evidencia do Marco](https://trello.com/c/ozOY2D7R) |
+| Ponto de Controle-Marco | Correção Sprint - [Evidencia do Marco](https://trello.com/c/ozOY2D7R) |
 | Status | A se realizar |
 | Data | 26/07/2016 a 27/07/2015 |
 | Participantes | Toda a Equipe |
@@ -49,7 +53,7 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 
 |  CRON4  | |
 |---|---|
-| Marco | Entrega Sprint - Não Necessita Evidencia |
+| Ponto de Controle-Marco | Entrega Sprint - Não Necessita Evidencia |
 | Status | A se realizar |
 | Data | 27/07/2015 |
 | Participantes | Toda a Equipe - Adriana |
