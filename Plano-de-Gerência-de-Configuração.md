@@ -39,14 +39,14 @@ Os itens que serão armazenados no repositório do projeto são os artefatos ref
 A adição de itens ao repositório deve ser controlada pelo responsável descrito na seção **Responsabilidades** do **PPR**.
 O padrão de nomenclatura para os documentos adicionados ao repositório é descrito a seguir:
 
-`IDENTIFICADOR-UNICO_DATA_VERSÃOX.Y`
+`Nome Artefato`
 
-* IDENTIFICADOR-UNICO
-	* Deverá ser adicionado um identificador único ao artefato, para que seja de fácil identificação dentro do repositório.
-* DATA
-	* Deverá ser adicionada a data de criação ou modificação do artefato
+* Nome Artefato
+	* Deverá ser adicionado um identificador único ao artefato, para que seja de fácil identificação na Wiki do Repositório; Este terá sua nomenclatura como um Substantivo Simples ou Composto.
 * VERSÃO X.Y
-	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário.
+	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo.
+* Dono do Artefato
+        * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO", PO (Product Owner).
 
 Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório.
 
@@ -58,19 +58,18 @@ Todos os artefatos referentes a documentação deverão possuir a extensão `.md
 
 ## Configuração e Controle de Mudança
 
-O processo para requerimento de mudanças e aprovação é identificado por um documento padrão (PFM), seguindo um conjunto de regras (template). Esse documento deve constar todas as informações referentes a decisão de se realizar uma mudança (identificador do documento de mudança ou problema, informações do interessado, data, título e subtítulo referentes à mudança ou problema, comportamento atual do sistema, motivação, comportamento esperado, entre outras informações não menos importantes). Após todas as informações necessárias forem preenchidas, este documento será vinculado à um outro documento de controle de problemas e mudanças, onde neles estarão contidas o identificador do documento de mudança ou problema, interessado e data, título, caminho em que o documento se encontra, entre outras informações não menos importantes presentes no documento. Assim sendo, possuímos uma forma efetiva e eficiente de rastrear documentos de mudança ou problema e possuir um controle a respeito de tais informações, assim como verificar prioridades presentes no sistema, e assinaturas de aprovação.
-Após tal controle, verificaremos se tal mudança é irrelevante, relevante ou relevante com previsão de impacto. Se for irrelevante, informaremos o Solicitante que tal mudança não irá ser realizada. Caso ela seja relevante e sem previsão de impacto, já passaremos diretamente a efetuar a mudança e logo ela será aprovada pelo Gerente de Configuração do Projeto. E se a mudança tenha relevância, mas haja alguma previsão de impacto nos demais artefatos ou no andamento do processo de desenvolvimento do **ILD**, este possível impacto terá que ser analisado e posteriormente discutido em uma reunião a fim de chegar em uma decisão aprovando tal mudança e prosseguindo com a implementação da mesma ou desaprovando-a e informando ao Solicitante.
+O processo para requerimento de mudanças e aprovação é identificado por uma Solicitação via Trello, onde o solicitante irá informar qual o documento será alterado para os Gerentes de Configuração e de Projeto. Essa solicitação será rapidamente analisada e notificada quanto prosseguir com tal pedido ou não. Ela será implementada, caso prossiga, e todos os envolvidos serão notificados quanto à sua existência, seguindo o padrão definido nesse documento.
 
 
 # Limitações que afetam o PGCS
 
 O PGCS pode ser afetado no seu planejamento devido a restrições de tempo dos integrantes da equipe, que possuem trabalhos externos ao projeto.
 Apenas os recursos humanos afetam a elaboração do projeto e o não seguimento do planejado pelo PGCS, pois as ferramentas utilizadas são _Open Source_ (Código Aberto) e possuem diversas alternativas no mercado para a substituíção sem alterações no resultado final.
-As atividades desempenhadas pelos membros da equipe podem sofrer alterações do planejado, cada membro da equipe possui horários indefinidos ao longo do para o desenvolvimento do projeto. No **PPR** é definido a carga horária de cada integrante da equipe e a disponibilidade em cada dia da semana. As atividades realizas são monitoradas utilizando as ferramentas descritas no **PPR** na seção de **Recursos**.
+As atividades desempenhadas pelos membros da equipe podem sofrer alterações do planejado. No **PPR** é definido a carga horária de cada integrante da equipe e a disponibilidade em cada dia da semana. As atividades realizas são monitoradas utilizando as ferramentas descritas no **PPR** na seção de **Recursos**.
 
 # Organização do Projeto
 
-A GCS possui uma organização de papéis e responsabilidades de total importância para um bom controle de todos os produtos gerados no decorrer do desenvolvimento. Dentre elas, estão presentes o Gestor de Configuração do Projeto, Gestor de Ferramentas de Gerência de Configuração, Gestor de Configuração de Software, Auditor de Configuração de Software e o desenvolvedor. O Gestor de Configuração do Projeto é responsável pelo acompanhamento das mudanças/alterações nos itens de configuração do projeto. O Gestor de Ferramentas de Gerência de Configuração é responsável pela infraestrutura utilizada para se realizar um bom controle e funcionamento da GCS. O Gerente de Configuração de Software é aquele responsável por gerenciar e coordenar a equipe de Gerência de Configuração de Software. O Auditor de Configuração de Software possui como responsabilidade a organização das auditorias de configuração no projeto. Por último encontra-se o desenvolver, que será aquele responsável por produzir os produtos que serão gerenciados e controlados.
+A GCS possui uma organização de papéis e responsabilidades de total importância para um bom controle de todos os produtos gerados no decorrer do desenvolvimento. O Gerente de Configuração de Software é aquele responsável por gerenciar e coordenar a equipe de Gerência de Configuração de Software. O desenvolver, que será aquele responsável por produzir os produtos que serão gerenciados e controlados.
 
 # Treinamentos
 
