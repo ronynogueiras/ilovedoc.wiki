@@ -141,7 +141,7 @@ Segue abaixo as atividades que deverão ser seguidas para efetuar o levantamento
 **Diretrizes - Documentação dos Requisitos:** Para a documentação dos requisitos, este processo usara da estratégia de cartões, sendo estes cartões a única maneira de documentar requisitos, funcionais e não-funcionais, e vedado qualquer outra forma de documentação de requisitos. Para auxilio na documentação deverá necessáriamente usar da ferramenta trello.com, pois a mesma auxilia a criação de cartões. Para controle data, nivel de urgência, responável  deverá ser ultilizado os recursos da ferramenta trello.com. Para rastreabilidade deverá ser associado o link do commit junto ao comentário do requisito concluído.
 
 **Todos os cartões deverão obrigátoriamente segui o seguinte Layout**
-|ID|Descrição|
+|ID|Descrição                                        |
 |---|------------------------------------------------|
 |001|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|
 **Artefatos Produzidos:**
