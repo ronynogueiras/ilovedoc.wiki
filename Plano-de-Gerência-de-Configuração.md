@@ -1,6 +1,6 @@
 Plano de Gerência de Configuração
 ------
-versão 1.4
+versão 1.5
 
 # Introdução
 
@@ -27,6 +27,7 @@ Nesta seção está descrito os termos, acrônimos e abreviaturas utilizadas nos
 | GP | Gerente de Projeto |
 | GC | Gerente de Configuração |
 | ILD | I Love Documentation (nome da aplicação) |
+| PO | Product Owner |
 
 ## Referências bibliográficas
 
@@ -43,22 +44,26 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 
 * Nome Artefato
 	* Deverá ser adicionado um identificador único ao artefato, para que seja de fácil identificação na Wiki do Repositório; Este terá sua nomenclatura como um Substantivo Simples ou Composto.
-* VERSÃO X.Y
-	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo.
+* versão X.Y
+	* Todos os artefatos deverão possuir um número de versão, iniciado em 1 (um) e incrementado a medida que for necessário no início do seu conteúdo, logo após o Título.
 * Dono do Artefato
- * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO", PO (Product Owner).
+ * Caso haja a necessidade logo após o nome do Artefato será adicionado a sigla de quem o disponibilizou. Por exemplo: "Documento Visão - PO".
 
-Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório.
+**Local de Armazenamento e formato de documentos**: Todos os artefatos referentes a documentação deverão possuir a extensão `.md` para serem adicionados a _Wiki_ do repositório, estarão disponiveis na coluna à direita da tela que vemos, com o devido nome associado ao seu conteúdo, como explicado anteriormente.
 
-* **Observação:**
+* **Observações:**
 	* Os artefatos produzidos deverão ter um breve comentário, identificando o que foi produzido ou alterado.
 	* Antes de cada "Commit" é obrigatório a comunicação com todo o grupo, via rede social, que será enviada uma alteração ou uma produção de artefato no repositório. Isso serve para que o repositório se mantenha sempre bem organizado.
 	* A revisão dos artefatos produzidos por cada integrante da equipe deverá ser realizada pelo _GP_ ou _GC_ (preferencialmente), **antes** de cada "Commit", verificando se é necessária a inclusão de tal artefato no repositório e se a identificação e descrição do mesmo está em conformidade com o seu conteúdo e com o que é proposto neste PGCS.
 	* Todos deverão realizar o "Pull" para atualizar o repositório antes de realizar o "Commit" e "Push".
 
+![Configuracao.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Configuracao.png?raw=true)
+
+
 ## Configuração e Controle de Mudança
 
-O processo para requerimento de mudanças e aprovação é identificado por uma Solicitação via Trello, onde o solicitante irá informar qual o documento será alterado para os Gerentes de Configuração e de Projeto. Essa solicitação será rapidamente analisada e notificada quanto prosseguir com tal pedido ou não. Ela será implementada, caso prossiga, e todos os envolvidos serão notificados quanto à sua existência, seguindo o padrão definido nesse documento.
+O processo para requerimento de mudanças é descrito na imagem abaixo:
+![Mudanca.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Mudanca.png?raw=true)
 
 
 # Limitações que afetam o PGCS
