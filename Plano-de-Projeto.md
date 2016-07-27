@@ -35,7 +35,7 @@ As responsabilidades foram atribuídas de acordo com a necessidade do projeto. A
 | Gabriel Barbosa | Desenvolvedor | Construção do software| [LinkedIn](https://br.linkedin.com/in/gabriel-barbosa-de-oliveira-703a7682) |
 | Guilherme Caixeita | Gerente de Qualidade | Garantir a qualidade do processo e do produto em construção | [Currículo](https://drive.google.com/file/d/0B_YJDBCvj54sbWJfOHlHQ285a0k/view) | 
 | João Henrique | Desenvolvedor | Construção do Software | _Não informado_| 
-| Lucas Vinicios | Desenvolvedor | Construção do Software | _Não Informado_ | 
+| Lucas Vinicios | Desenvolvedor | Construção do Software | [Currículo](https://www.dropbox.com/s/ue1x9agoc6vcfq2/Lucas%20Vinicios%20Ferreira%20Silva.pdf?dl=0) | 
 | Pedro Victor | Gerente de Configuração | Gerenciar a configuração do produto, o controle do repositório e do acesso aos artefatos | [LinkedIn](https://br.linkedin.com/in/pedro-victor-de-almeida-lopes-a24981112)|
 |Raphael Ferreira | Desenvolvedor | Construção do Software | _Não Informado_|
 | Rony Nogueira | Scrum Master / Product Owner | Gerenciar a execução do projeto e fornecer requisitos/histórias para a equipe de desenvolvimento | [LinkedIn](https://br.linkedin.com/in/rony-nogueira-188833117)|
