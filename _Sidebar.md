@@ -3,7 +3,7 @@
  - [Processo](https://github.com/ronynogueiras/ilovedoc/wiki/Processo-de-Desenvolvimento-I-Love-Documentation)
  - [Documento Visão - PO](https://github.com/ronynogueiras/ilovedoc/wiki/Documento-Vis%C3%A3o)
  - [Plano de Projeto](https://github.com/ronynogueiras/ilovedoc/wiki/Plano-de-Projeto)
- - [Cronogramas](https://github.com/ronynogueiras/ilovedoc/wiki/Cronogramas)
+ - [Cronogramas e Marcos do Projeto](https://github.com/ronynogueiras/ilovedoc/wiki/Cronogramas-e-Marcos-do-Projeto)
  - [Planejamento do Sprint](https://github.com/ronynogueiras/ilovedoc/wiki/Planejamento-do-Sprint)
  - [Backlog do Produto](https://github.com/ronynogueiras/ilovedoc/wiki/Backlog-do-Produto)
  - [Backlog dos Sprints](https://github.com/ronynogueiras/ilovedoc/wiki/Backlog-dos-Sprints)
