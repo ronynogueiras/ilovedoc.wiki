@@ -15,11 +15,11 @@ Em detalhe esta o cronograma do Sprint 4, que é o sprint atual no projeto, os d
 | CRON1 | Sprint Planning | Toda Equipe | 20/07/2016 a 22/05/2016 | 3 |
 | CRON2 | Sprint  | Toda Equipe |  23/07/2016 a 27/07/2016 | 10 | 
 | CRON3 | Correção Sprint | Toda Equipe |  27/07/2016 | 8 |
-| CRON4 | Entrega Sprint | Toda Equipe - Adriana |  27/07/2015 | 1 | 
+| CRON4 | Entrega Sprint | Toda Equipe - Adriana |  27/07/2015 | 2 | 
 
 ### Metria dos Esforços
 
-***Neste campo precisamos definir uma métrica para os esforços de trabalho em relação a Sprint, a professora pediu essa métrica de esforço***
+A métrica do esforço adotada foi a de tempo de trabalho, tendo em vista que calculamos 30 minutos por ponto de esforço.
 
 ### Pontos de Controle, Marcos e Detalhamentos
 
