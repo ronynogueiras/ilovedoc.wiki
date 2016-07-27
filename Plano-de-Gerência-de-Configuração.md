@@ -63,6 +63,9 @@ O padrão de nomenclatura para os documentos adicionados ao repositório é desc
 O processo para requerimento de mudanças é descrito na imagem abaixo:
 ![Mudanca.PNG](https://github.com/ronynogueiras/ilovedoc/blob/master/static/img/Mudanca.png?raw=true)
 
+* O PFM pode ser realizado pelo Trello, onde o solicitante criará um cartão e incluirá os Gerentes como Membros do Cartão;
+* Os Gerentes de Projeto e de Configuração são os que aprovam a mudança solicitada, analisando os possíveis impactos.
+
 ## Baselines
 Baselines provêm um padrão oficial em que o trabalho subsequente é baseado e onde apenas mudanças autorizadas são feitas. As linhas de base geradas no projeto estão descritas na Tabela abaixo.
 
